@@ -1,142 +1,110 @@
 Date,League,HomeTeam,AwayTeam,ExpHome,ExpAway,ExpTotal,Over15Pct,ImpliedOdds
-2026-11-27T19:45:00.000Z,Serie A,Venezia,Bologna,0.76,1.98,2.74,76,1.32
-2026-11-27T20:15:00.000Z,Liga Portugal Betclic,Marítimo,CD Nacional,1.01,1.48,2.49,71,1.41
-2026-11-28T15:00:00.000Z,Championship,West Bromwich Albion,Bristol City,2.45,0.79,3.24,83,1.2
-2026-11-28T16:15:00.000Z,Serie B,L.R. Vicenza,Cesena,1.07,2.16,3.23,83,1.2
-2026-11-28T17:00:00.000Z,Swiss Super League,Grasshopper Club Zürich,Basel,1.39,1.77,3.16,82,1.22
-2026-11-28T20:00:00.000Z,LaLiga,Real Madrid,Deportivo Alavés,2.3,0.73,3.03,81,1.23
-2026-11-28T19:30:00.000Z,Swiss Super League,Servette FC,FC Lausanne-Sport,1.95,1.06,3.01,80,1.25
-2026-11-28T15:00:00.000Z,Championship,Birmingham City,Bolton Wanderers,2.31,0.65,2.96,79,1.27
-2026-11-28T19:45:00.000Z,Serie A,Inter,Genoa,1.48,1.28,2.76,76,1.32
-2026-11-28T15:00:00.000Z,Stoiximan Super League,Iraklis 1908,Panetolikos,1.94,0.81,2.75,76,1.32
-2026-11-28T15:00:00.000Z,Championship,Queens Park Rangers,Sheffield United,1.1,1.62,2.72,75,1.33
-2026-11-28T19:30:00.000Z,MLS,Houston Dynamo,San Jose Earthquakes,1.33,1.36,2.69,75,1.33
-2026-11-28T21:30:00.000Z,MLS,Philadelphia Union,New England Revolution,1.18,1.44,2.62,74,1.35
-2026-11-28T20:30:00.000Z,Liga Portugal Betclic,Vitória SC,CF Estrela Amadora,1.62,0.99,2.61,73,1.37
-2026-11-28T14:00:00.000Z,Serie B,Ascoli,Virtus Entella,1.66,0.95,2.61,73,1.37
-2026-11-28T14:00:00.000Z,Serie B,Empoli,Hellas Verona,0.83,1.71,2.54,72,1.39
-2026-11-28T03:00:00.000Z,MLS,Real Salt Lake,Vancouver Whitecaps,0.92,1.58,2.5,71,1.41
-2026-11-28T17:30:00.000Z,Bundesliga,VfB Stuttgart,Eintracht Frankfurt,1.42,1.01,2.43,70,1.43
-2026-11-28T15:30:00.000Z,Liga Portugal Betclic,Moreirense,Santa Clara,0.87,1.58,2.45,70,1.43
-2026-11-28T15:00:00.000Z,Championship,West Ham United,Stoke City,0.68,1.73,2.41,69,1.45
-2026-11-28T15:00:00.000Z,Stoiximan Super League,NPS Volos,Asteras Aktor,0.96,1.4,2.36,68,1.47
-2026-11-28T15:30:00.000Z,Liga Portugal Betclic,FC Arouca,Rio Ave,1.59,0.73,2.32,67,1.49
-2026-11-28T14:30:00.000Z,Bundesliga,1. FC Köln,SV 07 Elversberg,1.12,1.09,2.21,65,1.54
-2026-11-28T15:15:00.000Z,LaLiga,Málaga,Athletic Club,0.74,1.48,2.22,65,1.54
-2026-11-28T15:00:00.000Z,Championship,Derby County,Watford,0.86,1.31,2.17,64,1.56
-2026-11-28T18:00:00.000Z,Liga Portugal Betclic,Académico Viseu FC,FC Alverca,1.24,0.93,2.17,64,1.56
-2026-11-28T14:00:00.000Z,Serie B,Carrarese,Juve Stabia,0.99,1.08,2.07,61,1.64
-2026-11-28T23:30:00.000Z,MLS,FC Cincinnati,Nashville SC,0.87,1.13,2.0,59,1.69
-2026-11-28T15:00:00.000Z,Championship,Wrexham,Portsmouth,0.96,0.96,1.92,57,1.75
-2026-11-28T17:30:00.000Z,LaLiga,Elche,Atlético Madrid,0.65,1.05,1.7,51,1.96
-2026-11-28T14:30:00.000Z,Bundesliga,SC Paderborn 07,FC Schalke 04,0.94,0.67,1.61,48,2.08
-2026-11-29T18:15:00.000Z,Eliteserien,Viking FK,Vålerenga IF,1.8,1.44,3.24,83,1.2
-2026-11-29T11:30:00.000Z,Serie A,Udinese,Fiorentina,1.28,1.96,3.24,83,1.2
-2026-11-29T01:30:00.000Z,MLS,Los Angeles FC,St.Louis City,1.64,1.42,3.06,81,1.23
-2026-11-29T19:00:00.000Z,Stoiximan Super League,AEK Athens,PAOK,1.75,1.2,2.95,79,1.27
-2026-11-29T17:00:00.000Z,Stoiximan Super League,Aris Thessaloniki,Olympiacos FC,1.07,1.89,2.96,79,1.27
-2026-11-29T15:00:00.000Z,Danish Superliga,FC København,FC Midtjylland,1.04,1.74,2.78,77,1.3
-2026-11-29T20:30:00.000Z,Liga Portugal Betclic,FC Porto,Sporting,1.66,1.07,2.73,76,1.32
-2026-11-29T18:30:00.000Z,Bundesliga,Borussia Dortmund,Bayer 04 Leverkusen,1.42,1.26,2.68,75,1.33
-2026-11-29T03:30:00.000Z,MLS,Portland Timbers,FC Dallas,1.07,1.64,2.71,75,1.33
-2026-11-29T15:45:00.000Z,Eredivisie,PEC Zwolle,AZ Alkmaar,1.37,1.26,2.63,74,1.35
-2026-11-29T13:30:00.000Z,Eredivisie,Fortuna Sittard,SC Heerenveen,1.06,1.58,2.64,74,1.35
-2026-11-29T18:30:00.000Z,Serie B,Arezzo,Pisa,0.84,1.69,2.53,72,1.39
-2026-11-29T13:00:00.000Z,LaLiga,Valencia,Osasuna,1.2,1.22,2.42,70,1.43
-2026-11-29T14:00:00.000Z,Serie B,Modena,Padova,1.44,0.88,2.32,67,1.49
-2026-11-29T14:00:00.000Z,Serie B,Südtirol,Mantova,0.98,1.28,2.26,66,1.52
-2026-11-29T15:00:00.000Z,Stoiximan Super League,Atromitos Athens,Panathinaikos,0.63,1.65,2.28,66,1.52
-2026-11-29T16:15:00.000Z,Serie B,Sampdoria,Cremonese,1.16,1.07,2.23,65,1.54
-2026-11-29T18:00:00.000Z,Liga Portugal Betclic,Gil Vicente,Estoril Praia,1.48,0.66,2.14,63,1.59
-2026-11-29T19:45:00.000Z,Serie A,Como,Juventus,1.26,0.86,2.12,63,1.59
-2026-11-29T15:30:00.000Z,Stoiximan Super League,OFI Crete,APO Levadiakos,0.9,1.07,1.97,59,1.69
-2026-11-29T17:30:00.000Z,LaLiga,Celta Vigo,Villarreal,0.97,0.95,1.92,57,1.75
-2026-11-30T18:00:00.000Z,Eliteserien,Lillestrøm SK,HamKam,1.84,1.35,3.19,83,1.2
-2026-11-30T19:30:00.000Z,Serie B,Catanzaro,Avellino,1.01,1.79,2.8,77,1.3
-2026-11-30T20:00:00.000Z,LaLiga,Espanyol,Getafe,1.18,0.73,1.91,57,1.75
-2026-11-30T20:15:00.000Z,Liga Portugal Betclic,Casa Pia,Sporting Braga,0.76,1.07,1.83,55,1.82
-2026-12-02T19:30:00.000Z,Premier League,Chelsea,Crystal Palace,2.07,1.12,3.19,83,1.2
-2026-12-02T20:15:00.000Z,Premier League,Aston Villa,Everton,1.89,1.14,3.03,81,1.23
-2026-12-02T20:30:00.000Z,LaLiga,Barcelona,Atlético Madrid,1.58,1.51,3.09,81,1.23
-2026-12-02T20:15:00.000Z,Premier League,Newcastle United,Manchester United,1.77,1.14,2.91,79,1.27
-2026-12-02T19:30:00.000Z,Premier League,Manchester City,Leeds United,1.34,1.3,2.64,74,1.35
-2026-12-02T19:30:00.000Z,Premier League,Liverpool,Sunderland,1.88,0.67,2.55,72,1.39
-2026-12-02T20:15:00.000Z,Premier League,Brentford,Arsenal,1.27,1.06,2.33,68,1.47
-2026-12-02T20:15:00.000Z,Premier League,Bournemouth,Brighton & Hove Albion,0.95,1.39,2.34,68,1.47
-2026-12-02T19:30:00.000Z,Premier League,Hull City,Nottingham Forest,1.33,0.87,2.2,65,1.54
-2026-12-03T20:00:00.000Z,Premier League,Tottenham Hotspur,Fulham,1.19,0.82,2.01,60,1.67
+2026-11-30T20:00:00.000Z,LaLiga,Espanyol,Getafe,1.17,0.73,1.9,57,1.75
+2026-11-30T20:15:00.000Z,Liga Portugal Betclic,Casa Pia,Sporting Braga,0.75,1.08,1.83,55,1.82
+2026-12-02T20:15:00.000Z,Premier League,Aston Villa,Everton,1.87,1.14,3.01,80,1.25
+2026-12-02T20:15:00.000Z,Premier League,Newcastle United,Manchester United,1.86,0.96,2.82,77,1.3
+2026-12-02T19:30:00.000Z,Premier League,Hull City,Nottingham Forest,1.64,1.15,2.79,77,1.3
+2026-12-02T19:30:00.000Z,Premier League,Manchester City,Leeds United,1.11,1.54,2.65,74,1.35
+2026-12-02T20:15:00.000Z,Premier League,Brentford,Arsenal,1.2,1.22,2.42,70,1.43
+2026-12-02T20:15:00.000Z,Premier League,Bournemouth,Brighton & Hove Albion,1.2,1.14,2.34,68,1.47
+2026-12-02T19:30:00.000Z,Premier League,Liverpool,Sunderland,1.53,0.5,2.03,60,1.67
+2026-12-03T03:00:00.000Z,MLS,San Jose Earthquakes,Houston Dynamo,1.37,1.5,2.87,78,1.28
+2026-12-03T00:00:00.000Z,MLS,New England Revolution,Philadelphia Union,1.1,0.94,2.04,60,1.67
+2026-12-03T20:00:00.000Z,Premier League,Tottenham Hotspur,Fulham,1.3,0.58,1.88,56,1.79
+2026-12-04T20:15:00.000Z,Liga Portugal Betclic,Sporting,Marítimo,2.31,0.71,3.02,80,1.25
 2026-12-04T19:00:00.000Z,Ligue 2,Annecy FC,Stade Lavallois,1.46,1.52,2.98,80,1.25
-2026-12-04T20:00:00.000Z,Championship,Sheffield United,West Ham United,1.95,0.96,2.91,79,1.27
-2026-12-04T19:30:00.000Z,Serie B,Pisa,Sampdoria,1.24,1.47,2.71,75,1.33
 2026-12-04T19:00:00.000Z,Ligue 2,Grenoble Foot 38,Guingamp,1.19,1.52,2.71,75,1.33
 2026-12-04T19:00:00.000Z,Ligue 2,US Boulogne Côte-d'Opale,Pau FC,1.28,1.39,2.67,75,1.33
-2026-12-05T12:30:00.000Z,Championship,Bolton Wanderers,Blackburn Rovers,1.28,1.92,3.2,83,1.2
-2026-12-05T17:30:00.000Z,LaLiga,Villarreal,Real Sociedad,1.51,1.67,3.18,83,1.2
-2026-12-05T20:00:00.000Z,LaLiga,Barcelona,Celta Vigo,1.96,1.14,3.1,82,1.22
-2026-12-05T16:00:00.000Z,Danish Superliga,AGF,Randers FC,2.34,0.72,3.06,81,1.23
+2026-12-04T19:30:00.000Z,Serie B,Pisa,Sampdoria,0.99,1.47,2.46,70,1.43
+2026-12-04T20:00:00.000Z,LaLiga,Deportivo Alavés,Espanyol,1.03,1.11,2.14,63,1.59
+2026-12-05T20:00:00.000Z,Premier League,Brentford,Manchester City,1.98,1.22,3.2,83,1.2
+2026-12-05T20:00:00.000Z,LaLiga,Barcelona,Celta Vigo,2.47,0.77,3.24,83,1.2
+2026-12-05T14:30:00.000Z,Bundesliga,FC Augsburg,1. FC Köln,1.37,1.77,3.14,82,1.22
+2026-12-05T17:30:00.000Z,LaLiga,Villarreal,Real Sociedad,1.54,1.57,3.11,82,1.22
+2026-12-05T14:00:00.000Z,Serie A,Monza,Como,0.86,2.24,3.1,82,1.22
+2026-12-05T12:30:00.000Z,Premier League,Chelsea,Liverpool,1.3,1.76,3.06,81,1.23
 2026-12-05T13:00:00.000Z,Ligue 2,USL Dunkerque,Red Star FC,1.67,1.37,3.04,81,1.23
-2026-12-05T14:30:00.000Z,Bundesliga,FC Augsburg,1. FC Köln,1.48,1.51,2.99,80,1.25
-2026-12-05T19:45:00.000Z,Serie A,Napoli,Lecce,2.08,0.94,3.02,80,1.25
-2026-12-05T13:00:00.000Z,LaLiga,Racing de Santander,Deportivo La Coruña,1.32,1.6,2.92,79,1.27
-2026-12-05T16:15:00.000Z,Serie B,Padova,L.R. Vicenza,1.76,1.17,2.93,79,1.27
-2026-12-05T12:30:00.000Z,Championship,Bristol City,Swansea City,1.24,1.61,2.85,78,1.28
-2026-12-05T12:30:00.000Z,Premier League,Chelsea,Liverpool,1.04,1.77,2.81,77,1.3
-2026-12-05T14:30:00.000Z,Bundesliga,1. FC Union Berlin,Hamburger SV,0.92,1.88,2.8,77,1.3
-2026-12-05T14:30:00.000Z,Bundesliga,SC Freiburg,TSG Hoffenheim,1.53,1.26,2.79,77,1.3
-2026-12-05T18:00:00.000Z,Stoiximan Super League,Olympiacos FC,AEK Athens,1.53,1.2,2.73,76,1.32
-2026-12-05T17:00:00.000Z,Eliteserien,Vålerenga IF,Rosenborg BK,0.96,1.73,2.69,75,1.33
-2026-12-05T14:00:00.000Z,Serie A,Monza,Como,0.92,1.77,2.69,75,1.33
-2026-12-05T18:30:00.000Z,Serie B,Juve Stabia,Benevento,1.17,1.53,2.7,75,1.33
-2026-12-05T14:00:00.000Z,Serie B,Mantova,Ascoli,1.05,1.66,2.71,75,1.33
-2026-12-05T15:00:00.000Z,Championship,Charlton Athletic,Birmingham City,0.7,1.95,2.65,74,1.35
-2026-12-05T15:00:00.000Z,Championship,Portsmouth,West Bromwich Albion,1.14,1.46,2.6,73,1.37
-2026-12-05T15:00:00.000Z,Premier League,Bournemouth,Hull City,1.54,0.98,2.52,72,1.39
-2026-12-05T15:00:00.000Z,Championship,Norwich City,Wrexham,1.6,0.96,2.56,72,1.39
-2026-12-05T18:00:00.000Z,Liga Portugal Betclic,Santa Clara,FC Porto,1.0,1.47,2.47,71,1.41
-2026-12-05T17:30:00.000Z,Premier League,Nottingham Forest,Brighton & Hove Albion,0.54,1.89,2.43,70,1.43
-2026-12-05T14:00:00.000Z,Serie B,Modena,Arezzo,1.8,0.54,2.34,68,1.47
-2026-12-05T14:00:00.000Z,Serie B,Cesena,Carrarese,1.44,0.91,2.35,68,1.47
-2026-12-05T12:30:00.000Z,Championship,Watford,Millwall,1.18,1.14,2.32,67,1.49
-2026-12-05T15:15:00.000Z,LaLiga,Rayo Vallecano,Levante UD,1.12,1.14,2.26,66,1.52
-2026-12-05T15:00:00.000Z,Premier League,Leeds United,Ipswich Town,1.3,0.9,2.2,65,1.54
-2026-12-05T15:00:00.000Z,Championship,Stoke City,Queens Park Rangers,1.43,0.78,2.21,65,1.54
+2026-12-05T15:00:00.000Z,Premier League,Bournemouth,Hull City,1.72,1.14,2.86,78,1.28
+2026-12-05T15:00:00.000Z,Championship,Charlton Athletic,Birmingham City,1.05,1.74,2.79,77,1.3
+2026-12-05T15:00:00.000Z,Premier League,Leeds United,Ipswich Town,1.74,1.03,2.77,76,1.32
+2026-12-05T14:30:00.000Z,Bundesliga,SC Freiburg,TSG Hoffenheim,1.61,1.16,2.77,76,1.32
+2026-12-05T18:30:00.000Z,Serie B,Juve Stabia,Benevento,1.05,1.69,2.74,76,1.32
+2026-12-05T19:45:00.000Z,Serie A,Napoli,Lecce,1.73,0.94,2.67,75,1.33
+2026-12-05T16:15:00.000Z,Serie B,Padova,L.R. Vicenza,1.53,1.17,2.7,75,1.33
+2026-12-05T14:00:00.000Z,Serie B,Mantova,Ascoli,1.17,1.49,2.66,74,1.35
+2026-12-05T16:00:00.000Z,Danish Superliga,AGF,Randers FC,2.04,0.54,2.58,73,1.37
+2026-12-05T17:30:00.000Z,Premier League,Nottingham Forest,Brighton & Hove Albion,0.8,1.64,2.44,70,1.43
+2026-12-05T14:00:00.000Z,Serie B,Cesena,Carrarese,1.44,0.99,2.43,70,1.43
+2026-12-05T15:00:00.000Z,Championship,Norwich City,Wrexham,1.51,0.75,2.26,66,1.52
+2026-12-05T18:00:00.000Z,Liga Portugal Betclic,Santa Clara,FC Porto,0.78,1.48,2.26,66,1.52
+2026-12-05T14:00:00.000Z,Serie B,Modena,Arezzo,1.89,0.37,2.26,66,1.52
+2026-12-05T15:00:00.000Z,Championship,Portsmouth,West Bromwich Albion,0.89,1.32,2.21,65,1.54
+2026-12-05T14:30:00.000Z,Bundesliga,1. FC Union Berlin,Hamburger SV,0.95,1.23,2.18,64,1.56
 2026-12-05T13:00:00.000Z,Ligue 2,Montpellier,Nantes,1.27,0.89,2.16,64,1.56
-2026-12-05T15:00:00.000Z,Championship,Wolverhampton,Southampton,1.25,0.88,2.13,63,1.59
+2026-12-05T15:00:00.000Z,Championship,Stoke City,Queens Park Rangers,1.15,0.94,2.09,62,1.61
+2026-12-05T20:00:00.000Z,Eredivisie,Fortuna Sittard,PEC Zwolle,0.91,1.2,2.11,62,1.61
 2026-12-05T19:45:00.000Z,Ligue 2,Saint-Étienne,Nancy,0.88,1.21,2.09,62,1.61
-2026-12-05T20:00:00.000Z,Eredivisie,Fortuna Sittard,PEC Zwolle,1.06,0.97,2.03,60,1.67
-2026-12-05T20:30:00.000Z,Liga Portugal Betclic,Sporting Braga,FC Arouca,0.73,0.76,1.49,44,2.27
-2026-12-06T11:00:00.000Z,Liga Portugal Betclic,Sporting,Marítimo,2.64,0.6,3.24,83,1.2
-2026-12-06T13:00:00.000Z,Swiss Super League,Basel,Servette FC,1.22,1.95,3.17,82,1.22
-2026-12-06T18:00:00.000Z,Stoiximan Super League,OFI Crete,Iraklis 1908,1.61,1.55,3.16,82,1.22
-2026-12-06T17:30:00.000Z,Stoiximan Super League,PAOK,NPS Volos,2.28,0.78,3.06,81,1.23
-2026-12-06T15:30:00.000Z,Swiss Super League,FC Lausanne-Sport,FC Sion,0.85,2.17,3.02,80,1.25
-2026-12-06T16:15:00.000Z,Serie B,Hellas Verona,Palermo,1.26,1.65,2.91,79,1.27
-2026-12-06T14:00:00.000Z,Serie B,Cremonese,Catanzaro,1.66,1.24,2.9,79,1.27
-2026-12-06T17:00:00.000Z,Serie A,Juventus,Udinese,1.96,0.78,2.74,76,1.32
-2026-12-06T20:30:00.000Z,Liga Portugal Betclic,Famalicão,Académico Viseu FC,1.14,1.58,2.72,75,1.33
-2026-12-06T17:00:00.000Z,Danish Superliga,AC Horsens,FC København,1.57,1.11,2.68,75,1.33
-2026-12-06T15:30:00.000Z,Liga Portugal Betclic,Rio Ave,Casa Pia,1.07,1.59,2.66,74,1.35
-2026-12-06T20:00:00.000Z,LaLiga,Atlético Madrid,Real Betis,1.62,1.0,2.62,74,1.35
-2026-12-06T15:00:00.000Z,Danish Superliga,Brøndby IF,Odense Boldklub,1.19,1.39,2.58,73,1.37
-2026-12-06T15:30:00.000Z,Liga Portugal Betclic,CF Estrela Amadora,Gil Vicente,0.99,1.48,2.47,71,1.41
-2026-12-06T14:00:00.000Z,Serie B,Avellino,Südtirol,1.79,0.68,2.47,71,1.41
-2026-12-06T16:30:00.000Z,Bundesliga,SV 07 Elversberg,VfB Stuttgart,1.01,1.42,2.43,70,1.43
-2026-12-06T11:30:00.000Z,Serie A,Genoa,Torino,1.37,1.01,2.38,69,1.45
-2026-12-06T14:00:00.000Z,Premier League,Newcastle United,Sunderland,1.41,0.93,2.34,68,1.47
-2026-12-06T17:30:00.000Z,LaLiga,Getafe,Valencia,0.92,1.44,2.36,68,1.47
-2026-12-06T18:00:00.000Z,Liga Portugal Betclic,Estoril Praia,Vitória SC,0.66,1.62,2.28,66,1.52
-2026-12-06T15:15:00.000Z,LaLiga,Athletic Club,Real Madrid,0.8,1.45,2.25,66,1.52
-2026-12-06T18:30:00.000Z,Serie B,Virtus Entella,Empoli,1.28,0.98,2.26,66,1.52
-2026-12-06T15:30:00.000Z,Stoiximan Super League,Panathinaikos,Aris Thessaloniki,1.4,0.84,2.24,66,1.52
-2026-12-06T16:30:00.000Z,Premier League,Tottenham Hotspur,Arsenal,1.19,0.98,2.17,64,1.56
-2026-12-06T13:00:00.000Z,Stoiximan Super League,PS Kalamata,APO Levadiakos,0.98,1.15,2.13,63,1.59
-2026-12-06T14:00:00.000Z,Premier League,Everton,Fulham,0.82,1.22,2.04,60,1.67
-2026-12-06T13:00:00.000Z,LaLiga,Osasuna,Elche,0.8,1.2,2.0,59,1.69
-2026-12-06T19:00:00.000Z,LaLiga,Deportivo Alavés,Espanyol,0.89,1.05,1.94,58,1.72
-2026-12-06T14:30:00.000Z,Bundesliga,FC Schalke 04,Borussia Dortmund,0.42,1.01,1.43,42,2.38
-2026-12-07T19:45:00.000Z,Serie A,Fiorentina,Cagliari,1.96,1.28,3.24,83,1.2
-2026-12-07T20:00:00.000Z,LaLiga,Sevilla,Málaga,1.6,1.31,2.91,79,1.27
+2026-12-05T15:00:00.000Z,Championship,Wolverhampton,Southampton,1.18,0.89,2.07,61,1.64
+2026-12-05T15:15:00.000Z,LaLiga,Rayo Vallecano,Levante UD,1.01,0.88,1.89,56,1.79
+2026-12-05T12:30:00.000Z,Championship,Watford,Millwall,0.89,0.97,1.86,55,1.82
+2026-12-05T20:30:00.000Z,Liga Portugal Betclic,Sporting Braga,FC Arouca,0.74,0.75,1.49,44,2.27
+2026-12-06T16:30:00.000Z,Bundesliga,SV 07 Elversberg,VfB Stuttgart,1.08,2.08,3.16,82,1.22
+2026-12-06T16:00:00.000Z,Stoiximan Super League,OFI Crete,Iraklis 1908,1.48,1.67,3.15,82,1.22
+2026-12-06T12:00:00.000Z,Championship,Burnley,Preston North End,1.15,1.84,2.99,80,1.25
+2026-12-06T20:30:00.000Z,Liga Portugal Betclic,Famalicão,Académico Viseu FC,1.4,1.59,2.99,80,1.25
+2026-12-06T16:15:00.000Z,Serie B,Hellas Verona,Palermo,1.26,1.73,2.99,80,1.25
+2026-12-06T14:00:00.000Z,Stoiximan Super League,Asteras Aktor,AE Kifisia,1.21,1.77,2.98,80,1.25
+2026-12-06T15:15:00.000Z,LaLiga,Athletic Club,Real Madrid,1.04,1.86,2.9,79,1.27
+2026-12-06T15:30:00.000Z,Swiss Super League,FC St. Gallen 1879,Grasshopper Club Zürich,1.88,0.91,2.79,77,1.3
+2026-12-06T14:00:00.000Z,Serie B,Cremonese,Catanzaro,1.79,1.01,2.8,77,1.3
+2026-12-06T15:30:00.000Z,Stoiximan Super League,Panathinaikos,Aris Thessaloniki,1.94,0.84,2.78,77,1.3
+2026-12-06T20:00:00.000Z,LaLiga,Atlético Madrid,Real Betis,1.7,1.04,2.74,76,1.32
+2026-12-06T18:00:00.000Z,Liga Portugal Betclic,Estoril Praia,Vitória SC,0.71,1.98,2.69,75,1.33
+2026-12-06T17:30:00.000Z,Stoiximan Super League,PAOK,NPS Volos,1.9,0.79,2.69,75,1.33
+2026-12-06T15:30:00.000Z,Liga Portugal Betclic,CF Estrela Amadora,Gil Vicente,0.74,1.89,2.63,74,1.35
+2026-12-06T15:00:00.000Z,Danish Superliga,Brøndby IF,Odense Boldklub,1.26,1.39,2.65,74,1.35
+2026-12-06T17:00:00.000Z,Serie A,Juventus,Udinese,1.68,0.91,2.59,73,1.37
+2026-12-06T11:30:00.000Z,Serie A,Genoa,Torino,1.27,1.21,2.48,71,1.41
+2026-12-06T15:30:00.000Z,Liga Portugal Betclic,Rio Ave,Casa Pia,1.08,1.28,2.36,68,1.47
+2026-12-06T15:30:00.000Z,Swiss Super League,FC Lausanne-Sport,FC Sion,0.78,1.55,2.33,68,1.47
+2026-12-06T13:00:00.000Z,Swiss Super League,Basel,Servette FC,0.85,1.5,2.35,68,1.47
+2026-12-06T17:00:00.000Z,Danish Superliga,AC Horsens,FC København,1.39,0.94,2.33,68,1.47
+2026-12-06T14:00:00.000Z,Serie B,Avellino,Südtirol,1.68,0.68,2.36,68,1.47
+2026-12-06T13:00:00.000Z,Stoiximan Super League,PS Kalamata,APO Levadiakos,1.12,1.21,2.33,68,1.47
+2026-12-06T14:30:00.000Z,Bundesliga,FC Schalke 04,Borussia Dortmund,0.58,1.66,2.24,66,1.52
+2026-12-06T14:00:00.000Z,Premier League,Everton,Fulham,0.9,1.3,2.2,65,1.54
+2026-12-06T18:30:00.000Z,Serie B,Virtus Entella,Empoli,1.05,1.16,2.21,65,1.54
+2026-12-06T17:30:00.000Z,LaLiga,Getafe,Valencia,0.79,1.3,2.09,62,1.61
+2026-12-06T13:00:00.000Z,LaLiga,Osasuna,Elche,0.96,1.08,2.04,60,1.67
+2026-12-06T16:30:00.000Z,Premier League,Tottenham Hotspur,Arsenal,1.06,0.78,1.84,55,1.82
+2026-12-06T14:00:00.000Z,Premier League,Newcastle United,Sunderland,1.06,0.58,1.64,49,2.04
+2026-12-07T18:00:00.000Z,Danish Superliga,Viborg FF,Sønderjyske Fodbold,2.01,1.03,3.04,81,1.23
+2026-12-07T19:45:00.000Z,Serie A,Fiorentina,Cagliari,1.86,1.21,3.07,81,1.23
 2026-12-07T18:45:00.000Z,Ligue 2,Rodez AF,Stade de Reims,1.17,1.67,2.84,78,1.28
-2026-12-07T17:30:00.000Z,Serie A,Venezia,Sassuolo,1.47,1.24,2.71,75,1.33
-2026-12-07T20:15:00.000Z,Liga Portugal Betclic,FC Alverca,Moreirense,1.47,1.08,2.55,72,1.39
-2026-12-07T17:00:00.000Z,Stoiximan Super League,Panetolikos,Atromitos Athens,0.59,1.79,2.38,69,1.45
+2026-12-07T20:15:00.000Z,Liga Portugal Betclic,FC Alverca,Moreirense,1.35,0.99,2.34,68,1.47
+2026-12-07T17:00:00.000Z,Stoiximan Super League,Panetolikos,Atromitos Athens,0.6,1.64,2.24,66,1.52
+2026-12-07T17:30:00.000Z,Serie A,Venezia,Sassuolo,1.27,0.94,2.21,65,1.54
+2026-12-08T19:45:00.000Z,Championship,Blackburn Rovers,Norwich City,0.97,2.18,3.15,82,1.22
+2026-12-08T16:15:00.000Z,Serie B,Ascoli,Juve Stabia,2.03,0.98,3.01,80,1.25
+2026-12-08T20:00:00.000Z,Championship,West Ham United,Middlesbrough,0.97,1.98,2.95,79,1.27
+2026-12-08T19:45:00.000Z,Championship,Millwall,Sheffield United,0.81,1.98,2.79,77,1.3
+2026-12-08T11:30:00.000Z,Serie B,Benevento,Padova,1.46,1.26,2.72,75,1.33
+2026-12-08T14:00:00.000Z,Serie B,L.R. Vicenza,Mantova,0.99,1.53,2.52,72,1.39
+2026-12-08T14:00:00.000Z,Serie B,Carrarese,Pisa,1.26,1.08,2.34,68,1.47
+2026-12-08T19:45:00.000Z,Championship,Queens Park Rangers,Wolverhampton,0.83,1.4,2.23,65,1.54
+2026-12-08T18:30:00.000Z,Serie B,Sampdoria,Modena,0.74,1.49,2.23,65,1.54
+2026-12-08T20:00:00.000Z,Championship,Birmingham City,Watford,1.52,0.63,2.15,63,1.59
+2026-12-08T19:45:00.000Z,Championship,Wrexham,Charlton Athletic,1.11,0.79,1.9,57,1.75
+2026-12-09T20:00:00.000Z,Championship,Southampton,Burnley,2.22,0.97,3.19,83,1.2
+2026-12-09T20:00:00.000Z,UEFA Champions League,VfB Stuttgart,Lille,2.0,1.2,3.2,83,1.2
+2026-12-09T20:00:00.000Z,UEFA Champions League,Borussia Dortmund,Inter,1.45,1.7,3.15,82,1.22
+2026-12-09T19:00:00.000Z,Serie B,Palermo,Cremonese,1.42,1.47,2.89,78,1.28
+2026-12-09T19:00:00.000Z,Serie B,Empoli,Südtirol,1.32,1.5,2.82,77,1.3
+2026-12-09T17:45:00.000Z,UEFA Champions League,ŠK Slovan Bratislava,Shakhtar Donetsk,0.59,1.95,2.54,72,1.39
+2026-12-09T19:00:00.000Z,Serie B,Catanzaro,Virtus Entella,1.58,0.89,2.47,71,1.41
+2026-12-09T20:00:00.000Z,UEFA Champions League,PSV Eindhoven,Atlético Madrid,0.85,1.57,2.42,70,1.43
+2026-12-09T19:45:00.000Z,Championship,Derby County,Bristol City,1.12,1.25,2.37,68,1.47
+2026-12-09T19:00:00.000Z,Serie B,Arezzo,Cesena,0.58,1.68,2.26,66,1.52
+2026-12-09T19:45:00.000Z,Championship,Lincoln City,Stoke City,0.6,1.52,2.12,63,1.59
+2026-12-09T19:45:00.000Z,Championship,Preston North End,Portsmouth,1.04,1.05,2.09,62,1.61
+2026-12-09T18:00:00.000Z,Serie B,Hellas Verona,Avellino,0.81,1.16,1.97,59,1.69
