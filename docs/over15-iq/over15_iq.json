@@ -1,2219 +1,5 @@
 [
   {
-    "match_id": "mt_644694386",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-04T20:15:00.000Z",
-    "date_key": "2026-12-04",
-    "home_team": "Sporting",
-    "away_team": "Mar\u00edtimo",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        1,
-        2,
-        3,
-        1,
-        2,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 2.57,
-      "goals_list": [
-        0,
-        1,
-        1,
-        1,
-        0,
-        0,
-        1
-      ]
-    },
-    "odds": 1.23,
-    "exp_home": 2.32,
-    "exp_away": 0.71,
-    "exp_total": 3.03,
-    "over15": 81
-  },
-  {
-    "match_id": "mt_155800574",
-    "league": "Ligue 2",
-    "date": "2026-12-04T19:00:00.000Z",
-    "date_key": "2026-12-04",
-    "home_team": "Annecy FC",
-    "away_team": "Stade Lavallois",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        1,
-        1,
-        1,
-        3,
-        0,
-        0,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        1,
-        2,
-        3,
-        0,
-        1,
-        0,
-        1
-      ]
-    },
-    "odds": 1.25,
-    "exp_home": 1.46,
-    "exp_away": 1.52,
-    "exp_total": 2.98,
-    "over15": 80
-  },
-  {
-    "match_id": "mt_466277618",
-    "league": "Ligue 2",
-    "date": "2026-12-04T19:00:00.000Z",
-    "date_key": "2026-12-04",
-    "home_team": "Grenoble Foot 38",
-    "away_team": "Guingamp",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        1,
-        0,
-        0,
-        1,
-        1,
-        3,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        1,
-        0,
-        1,
-        2,
-        3,
-        0,
-        1
-      ]
-    },
-    "odds": 1.33,
-    "exp_home": 1.19,
-    "exp_away": 1.52,
-    "exp_total": 2.71,
-    "over15": 75
-  },
-  {
-    "match_id": "mt_511922131",
-    "league": "Ligue 2",
-    "date": "2026-12-04T19:00:00.000Z",
-    "date_key": "2026-12-04",
-    "home_team": "US Boulogne C\u00f4te-d'Opale",
-    "away_team": "Pau FC",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
-        1,
-        2,
-        1,
-        0,
-        3,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        2,
-        3,
-        2,
-        2,
-        3,
-        0,
-        1
-      ]
-    },
-    "odds": 1.33,
-    "exp_home": 1.28,
-    "exp_away": 1.39,
-    "exp_total": 2.67,
-    "over15": 75
-  },
-  {
-    "match_id": "mt_644033455",
-    "league": "Ligue 2",
-    "date": "2026-12-04T19:00:00.000Z",
-    "date_key": "2026-12-04",
-    "home_team": "Montpellier",
-    "away_team": "Nantes",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        2,
-        3,
-        2,
-        3,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        2,
-        0,
-        2,
-        0,
-        1,
-        2,
-        1
-      ]
-    },
-    "odds": 1.56,
-    "exp_home": 1.27,
-    "exp_away": 0.89,
-    "exp_total": 2.16,
-    "over15": 64
-  },
-  {
-    "match_id": "mt_466425089",
-    "league": "LaLiga",
-    "date": "2026-12-04T20:00:00.000Z",
-    "date_key": "2026-12-04",
-    "home_team": "Deportivo Alav\u00e9s",
-    "away_team": "Espanyol",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        1,
-        1,
-        1,
-        1,
-        0,
-        3,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 0.57,
-      "goals_list": [
-        1,
-        0,
-        1,
-        1,
-        0,
-        1,
-        0
-      ]
-    },
-    "odds": 1.92,
-    "exp_home": 0.76,
-    "exp_away": 0.99,
-    "exp_total": 1.75,
-    "over15": 52
-  },
-  {
-    "match_id": "mt_022058197",
-    "league": "LaLiga",
-    "date": "2026-12-05T20:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Barcelona",
-    "away_team": "Celta Vigo",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 3.43,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        5,
-        1,
-        6,
-        2,
-        3,
-        5,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        0,
-        2,
-        0,
-        0,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.2,
-    "exp_home": 2.39,
-    "exp_away": 0.82,
-    "exp_total": 3.21,
-    "over15": 83
-  },
-  {
-    "match_id": "mt_644620491",
-    "league": "Bundesliga",
-    "date": "2026-12-05T14:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "FC Augsburg",
-    "away_team": "1. FC K\u00f6ln",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.29,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        2,
-        3,
-        1,
-        1,
-        2,
-        3,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        2,
-        0,
-        0,
-        1,
-        1,
-        1,
-        5
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 1.37,
-    "exp_away": 1.77,
-    "exp_total": 3.14,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_200719333",
-    "league": "Serie A",
-    "date": "2026-12-05T14:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Monza",
-    "away_team": "Como",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        4,
-        2,
-        1,
-        1,
-        0,
-        3,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.57,
-      "goals_list": [
-        3,
-        2,
-        3,
-        1,
-        0,
-        2,
-        3
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 0.87,
-    "exp_away": 2.24,
-    "exp_total": 3.11,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_022058101",
-    "league": "LaLiga",
-    "date": "2026-12-05T17:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Villarreal",
-    "away_team": "Real Sociedad",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        0,
-        0,
-        2,
-        0,
-        2,
-        2,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 2.29,
-      "goals_list": [
-        5,
-        2,
-        1,
-        1,
-        2,
-        2,
-        0
-      ]
-    },
-    "odds": 1.23,
-    "exp_home": 1.71,
-    "exp_away": 1.35,
-    "exp_total": 3.06,
-    "over15": 81
-  },
-  {
-    "match_id": "mt_022544294",
-    "league": "Ligue 2",
-    "date": "2026-12-05T13:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "USL Dunkerque",
-    "away_team": "Red Star FC",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        0,
-        3,
-        1,
-        0,
-        3,
-        3
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        3,
-        3,
-        0,
-        1,
-        1,
-        0,
-        2
-      ]
-    },
-    "odds": 1.23,
-    "exp_home": 1.67,
-    "exp_away": 1.37,
-    "exp_total": 3.04,
-    "over15": 81
-  },
-  {
-    "match_id": "mt_155834711",
-    "league": "Premier League",
-    "date": "2026-12-05T20:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Brentford",
-    "away_team": "Manchester City",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        1,
-        2,
-        0,
-        4,
-        4,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        3,
-        1,
-        0,
-        1,
-        1,
-        2,
-        2
-      ]
-    },
-    "odds": 1.27,
-    "exp_home": 1.89,
-    "exp_away": 1.04,
-    "exp_total": 2.93,
-    "over15": 79
-  },
-  {
-    "match_id": "mt_200193133",
-    "league": "Premier League",
-    "date": "2026-12-05T12:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Chelsea",
-    "away_team": "Liverpool",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        2,
-        0,
-        2,
-        0,
-        1,
-        2,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        2,
-        2,
-        0,
-        3,
-        4,
-        1,
-        2
-      ]
-    },
-    "odds": 1.28,
-    "exp_home": 0.87,
-    "exp_away": 1.98,
-    "exp_total": 2.85,
-    "over15": 78
-  },
-  {
-    "match_id": "mt_733746334",
-    "league": "Bundesliga",
-    "date": "2026-12-05T14:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "SC Freiburg",
-    "away_team": "TSG Hoffenheim",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        2,
-        1,
-        1,
-        2,
-        2,
-        1,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        2,
-        2,
-        3,
-        0,
-        2,
-        0,
-        0
-      ]
-    },
-    "odds": 1.32,
-    "exp_home": 1.61,
-    "exp_away": 1.16,
-    "exp_total": 2.77,
-    "over15": 76
-  },
-  {
-    "match_id": "mt_466829420",
-    "league": "Serie A",
-    "date": "2026-12-05T19:45:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Napoli",
-    "away_team": "Lecce",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        0,
-        3,
-        4,
-        0,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        3,
-        0,
-        1,
-        1,
-        1,
-        0,
-        1
-      ]
-    },
-    "odds": 1.33,
-    "exp_home": 1.74,
-    "exp_away": 0.95,
-    "exp_total": 2.69,
-    "over15": 75
-  },
-  {
-    "match_id": "mt_511976968",
-    "league": "Premier League",
-    "date": "2026-12-05T15:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Leeds United",
-    "away_team": "Ipswich Town",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        0,
-        0,
-        1,
-        4,
-        3,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        2,
-        1,
-        2,
-        1,
-        0,
-        2,
-        0
-      ]
-    },
-    "odds": 1.35,
-    "exp_home": 1.74,
-    "exp_away": 0.9,
-    "exp_total": 2.64,
-    "over15": 74
-  },
-  {
-    "match_id": "mt_466817602",
-    "league": "Danish Superliga",
-    "date": "2026-12-05T16:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "AGF",
-    "away_team": "Randers FC",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        3,
-        1,
-        2,
-        0,
-        2,
-        2,
-        3
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        0,
-        0,
-        1,
-        1,
-        1,
-        0,
-        1
-      ]
-    },
-    "odds": 1.37,
-    "exp_home": 2.03,
-    "exp_away": 0.54,
-    "exp_total": 2.57,
-    "over15": 73
-  },
-  {
-    "match_id": "mt_466486792",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-05T18:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Santa Clara",
-    "away_team": "FC Porto",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        2,
-        0,
-        1,
-        1,
-        2,
-        1,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.57,
-      "avg_conceded": 0.57,
-      "goals_list": [
-        4,
-        3,
-        2,
-        1,
-        4,
-        2,
-        2
-      ]
-    },
-    "odds": 1.52,
-    "exp_home": 0.79,
-    "exp_away": 1.48,
-    "exp_total": 2.27,
-    "over15": 66
-  },
-  {
-    "match_id": "mt_988973882",
-    "league": "Bundesliga",
-    "date": "2026-12-05T14:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "1. FC Union Berlin",
-    "away_team": "Hamburger SV",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        1,
-        0,
-        1,
-        1,
-        0,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        3,
-        1,
-        0,
-        1,
-        3,
-        0,
-        0
-      ]
-    },
-    "odds": 1.56,
-    "exp_home": 0.95,
-    "exp_away": 1.23,
-    "exp_total": 2.18,
-    "over15": 64
-  },
-  {
-    "match_id": "mt_899742686",
-    "league": "Premier League",
-    "date": "2026-12-05T15:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Bournemouth",
-    "away_team": "Hull City",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.29,
-      "goals_list": [
-        2,
-        3,
-        2,
-        2,
-        2,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        0,
-        1,
-        2,
-        0,
-        2,
-        3,
-        1
-      ]
-    },
-    "odds": 1.61,
-    "exp_home": 1.51,
-    "exp_away": 0.59,
-    "exp_total": 2.1,
-    "over15": 62
-  },
-  {
-    "match_id": "mt_022911722",
-    "league": "Eredivisie",
-    "date": "2026-12-05T20:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Fortuna Sittard",
-    "away_team": "PEC Zwolle",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        1,
-        2,
-        1,
-        1,
-        2,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        0,
-        4,
-        1,
-        1,
-        1,
-        3,
-        1
-      ]
-    },
-    "odds": 1.61,
-    "exp_home": 0.91,
-    "exp_away": 1.2,
-    "exp_total": 2.11,
-    "over15": 62
-  },
-  {
-    "match_id": "mt_155800583",
-    "league": "Ligue 2",
-    "date": "2026-12-05T19:45:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Saint-\u00c9tienne",
-    "away_team": "Nancy",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        2,
-        2,
-        1,
-        1,
-        0,
-        2,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        4,
-        1,
-        2,
-        1,
-        4,
-        1,
-        1
-      ]
-    },
-    "odds": 1.61,
-    "exp_home": 0.88,
-    "exp_away": 1.21,
-    "exp_total": 2.09,
-    "over15": 62
-  },
-  {
-    "match_id": "mt_377405452",
-    "league": "Premier League",
-    "date": "2026-12-05T17:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Nottingham Forest",
-    "away_team": "Brighton & Hove Albion",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        0,
-        1,
-        0,
-        3,
-        0,
-        3,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        5,
-        0,
-        1,
-        2,
-        0,
-        0,
-        0
-      ]
-    },
-    "odds": 1.67,
-    "exp_home": 0.8,
-    "exp_away": 1.24,
-    "exp_total": 2.04,
-    "over15": 60
-  },
-  {
-    "match_id": "mt_899874370",
-    "league": "LaLiga",
-    "date": "2026-12-05T15:15:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Rayo Vallecano",
-    "away_team": "Levante UD",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
-        1,
-        0,
-        3,
-        0,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        1,
-        3,
-        1,
-        0,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.75,
-    "exp_home": 1.02,
-    "exp_away": 0.88,
-    "exp_total": 1.9,
-    "over15": 57
-  },
-  {
-    "match_id": "mt_155165049",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-05T20:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Sporting Braga",
-    "away_team": "FC Arouca",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        0,
-        1,
-        1,
-        0,
-        3,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        1,
-        2,
-        1,
-        1,
-        1,
-        0,
-        0
-      ]
-    },
-    "odds": 2.17,
-    "exp_home": 0.73,
-    "exp_away": 0.82,
-    "exp_total": 1.55,
-    "over15": 46
-  },
-  {
-    "match_id": "mt_511589113",
-    "league": "Bundesliga",
-    "date": "2026-12-06T16:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "SV 07 Elversberg",
-    "away_team": "VfB Stuttgart",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 2.43,
-      "goals_list": [
-        0,
-        4,
-        0,
-        4,
-        1,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        0,
-        2,
-        4,
-        1,
-        0,
-        2
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 1.08,
-    "exp_away": 2.08,
-    "exp_total": 3.16,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_899874309",
-    "league": "LaLiga",
-    "date": "2026-12-06T15:15:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Athletic Club",
-    "away_team": "Real Madrid",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        1,
-        4,
-        2,
-        1,
-        0,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.71,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        4,
-        2,
-        3,
-        3,
-        2,
-        1,
-        4
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 1.04,
-    "exp_away": 2.13,
-    "exp_total": 3.17,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_208359661",
-    "league": "MLS",
-    "date": "2026-12-06T20:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "FC Dallas",
-    "away_team": "St.Louis City",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        3,
-        0,
-        1,
-        3,
-        3,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        0,
-        2,
-        0,
-        1,
-        3,
-        1,
-        1
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 2.08,
-    "exp_away": 1.02,
-    "exp_total": 3.1,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_895452236",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-06T16:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "OFI Crete",
-    "away_team": "Iraklis 1908",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        0,
-        3,
-        2,
-        1,
-        0,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        2,
-        1,
-        2,
-        1,
-        1,
-        2,
-        3
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 1.48,
-    "exp_away": 1.67,
-    "exp_total": 3.15,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_988928101",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-06T20:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Famalic\u00e3o",
-    "away_team": "Acad\u00e9mico Viseu FC",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        1,
-        4,
-        1,
-        4,
-        0,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        2,
-        2,
-        2,
-        2,
-        2,
-        0,
-        1
-      ]
-    },
-    "odds": 1.23,
-    "exp_home": 1.24,
-    "exp_away": 1.79,
-    "exp_total": 3.03,
-    "over15": 81
-  },
-  {
-    "match_id": "mt_643138823",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-06T14:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Asteras Aktor",
-    "away_team": "AE Kifisia",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        2,
-        1,
-        0,
-        1,
-        1,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        2,
-        1,
-        3,
-        2,
-        3,
-        0,
-        2
-      ]
-    },
-    "odds": 1.25,
-    "exp_home": 1.21,
-    "exp_away": 1.77,
-    "exp_total": 2.98,
-    "over15": 80
-  },
-  {
-    "match_id": "mt_645821332",
-    "league": "MLS",
-    "date": "2026-12-06T17:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Charlotte FC",
-    "away_team": "FC Cincinnati",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.71,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        2,
-        2,
-        4,
-        4,
-        3,
-        2,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        2,
-        2,
-        1,
-        0,
-        3,
-        1,
-        1
-      ]
-    },
-    "odds": 1.3,
-    "exp_home": 1.44,
-    "exp_away": 1.37,
-    "exp_total": 2.81,
-    "over15": 77
-  },
-  {
-    "match_id": "mt_157493007",
-    "league": "MLS",
-    "date": "2026-12-06T00:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "New England Revolution",
-    "away_team": "Columbus Crew",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        3,
-        1,
-        0,
-        2,
-        0,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.71,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        2,
-        4,
-        2,
-        3,
-        4,
-        3,
-        1
-      ]
-    },
-    "odds": 1.3,
-    "exp_home": 0.9,
-    "exp_away": 1.89,
-    "exp_total": 2.79,
-    "over15": 77
-  },
-  {
-    "match_id": "mt_649810121",
-    "league": "Swiss Super League",
-    "date": "2026-12-06T15:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "FC St. Gallen 1879",
-    "away_team": "Grasshopper Club Z\u00fcrich",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        3,
-        1,
-        0,
-        2,
-        5,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        1,
-        0,
-        0,
-        2,
-        1,
-        1,
-        2
-      ]
-    },
-    "odds": 1.3,
-    "exp_home": 1.88,
-    "exp_away": 0.91,
-    "exp_total": 2.79,
-    "over15": 77
-  },
-  {
-    "match_id": "mt_150304491",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-06T15:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Panathinaikos",
-    "away_team": "Aris Thessaloniki",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.29,
-      "avg_conceded": 0.43,
-      "goals_list": [
-        0,
-        5,
-        1,
-        2,
-        2,
-        2,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        3,
-        2,
-        3,
-        0,
-        3,
-        1,
-        0
-      ]
-    },
-    "odds": 1.3,
-    "exp_home": 1.94,
-    "exp_away": 0.84,
-    "exp_total": 2.78,
-    "over15": 77
-  },
-  {
-    "match_id": "mt_200219578",
-    "league": "LaLiga",
-    "date": "2026-12-06T20:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Atl\u00e9tico Madrid",
-    "away_team": "Real Betis",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        1,
-        2,
-        1,
-        3,
-        3,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        5,
-        2,
-        0,
-        2,
-        2,
-        1,
-        0
-      ]
-    },
-    "odds": 1.32,
-    "exp_home": 1.59,
-    "exp_away": 1.15,
-    "exp_total": 2.74,
-    "over15": 76
-  },
-  {
-    "match_id": "mt_377128780",
-    "league": "Danish Superliga",
-    "date": "2026-12-06T15:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Br\u00f8ndby IF",
-    "away_team": "Odense Boldklub",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        5,
-        1,
-        3,
-        2,
-        0,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        0,
-        2,
-        1,
-        4,
-        1,
-        2,
-        2
-      ]
-    },
-    "odds": 1.32,
-    "exp_home": 1.26,
-    "exp_away": 1.48,
-    "exp_total": 2.74,
-    "over15": 76
-  },
-  {
-    "match_id": "mt_200270630",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-06T18:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Estoril Praia",
-    "away_team": "Vit\u00f3ria SC",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 2.29,
-      "goals_list": [
-        0,
-        0,
-        1,
-        1,
-        1,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        1,
-        1,
-        0,
-        5,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.33,
-    "exp_home": 0.71,
-    "exp_away": 1.97,
-    "exp_total": 2.68,
-    "over15": 75
-  },
-  {
-    "match_id": "mt_206963303",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-06T17:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "PAOK",
-    "away_team": "NPS Volos",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        1,
-        2,
-        1,
-        2,
-        1,
-        4,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        2,
-        0,
-        0,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    "odds": 1.33,
-    "exp_home": 1.9,
-    "exp_away": 0.79,
-    "exp_total": 2.69,
-    "over15": 75
-  },
-  {
-    "match_id": "mt_733753912",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-06T15:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "CF Estrela Amadora",
-    "away_team": "Gil Vicente",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        3,
-        0,
-        0,
-        0,
-        1,
-        2,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        1,
-        1,
-        2,
-        0,
-        0,
-        2,
-        4
-      ]
-    },
-    "odds": 1.35,
-    "exp_home": 0.73,
-    "exp_away": 1.9,
-    "exp_total": 2.63,
-    "over15": 74
-  },
-  {
-    "match_id": "mt_511496596",
-    "league": "Serie A",
-    "date": "2026-12-06T17:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Juventus",
-    "away_team": "Udinese",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        0,
-        2,
-        0,
-        2,
-        2,
-        4,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        0,
-        0,
-        0,
-        2,
-        1,
-        1,
-        1
-      ]
-    },
-    "odds": 1.37,
-    "exp_home": 1.67,
-    "exp_away": 0.91,
-    "exp_total": 2.58,
-    "over15": 73
-  },
-  {
-    "match_id": "mt_022032479",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-06T15:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Rio Ave",
-    "away_team": "Casa Pia",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        3,
-        0,
-        3,
-        0,
-        1,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        1,
-        2,
-        0,
-        2,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.39,
-    "exp_home": 1.16,
-    "exp_away": 1.4,
-    "exp_total": 2.56,
-    "over15": 72
-  },
-  {
-    "match_id": "mt_155684177",
-    "league": "Serie A",
-    "date": "2026-12-06T11:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Genoa",
-    "away_team": "Torino",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        1,
-        2,
-        2,
-        1,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        3,
-        3,
-        1,
-        0,
-        1,
-        0,
-        1
-      ]
-    },
-    "odds": 1.41,
-    "exp_home": 1.27,
-    "exp_away": 1.22,
-    "exp_total": 2.49,
-    "over15": 71
-  },
-  {
-    "match_id": "mt_514671756",
-    "league": "Swiss Super League",
-    "date": "2026-12-06T15:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "FC Lausanne-Sport",
-    "away_team": "FC Sion",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        0,
-        0,
-        0,
-        4,
-        1,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        0,
-        1,
-        1,
-        4,
-        2,
-        0
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 0.78,
-    "exp_away": 1.55,
-    "exp_total": 2.33,
-    "over15": 68
-  },
-  {
-    "match_id": "mt_023785880",
-    "league": "Swiss Super League",
-    "date": "2026-12-06T13:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Basel",
-    "away_team": "Servette FC",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        1,
-        0,
-        0,
-        1,
-        3,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        3,
-        2,
-        1,
-        0,
-        0,
-        0
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 0.85,
-    "exp_away": 1.5,
-    "exp_total": 2.35,
-    "over15": 68
-  },
-  {
-    "match_id": "mt_022394219",
-    "league": "Danish Superliga",
-    "date": "2026-12-06T17:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "AC Horsens",
-    "away_team": "FC K\u00f8benhavn",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        3,
-        0,
-        5,
-        0,
-        0,
-        3,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        1,
-        1,
-        1,
-        2,
-        1,
-        0,
-        0
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 1.39,
-    "exp_away": 0.94,
-    "exp_total": 2.33,
-    "over15": 68
-  },
-  {
-    "match_id": "mt_024847711",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-06T13:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "PS Kalamata",
-    "away_team": "APO Levadiakos",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        3,
-        4,
-        0,
-        1,
-        1,
-        0,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        0,
-        0,
-        0,
-        3,
-        1,
-        1,
-        0
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 1.12,
-    "exp_away": 1.21,
-    "exp_total": 2.33,
-    "over15": 68
-  },
-  {
-    "match_id": "mt_644620438",
-    "league": "Bundesliga",
-    "date": "2026-12-06T14:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "FC Schalke 04",
-    "away_team": "Borussia Dortmund",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        1,
-        0,
-        0,
-        0,
-        1,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        2,
-        0,
-        1,
-        2,
-        2,
-        1,
-        1
-      ]
-    },
-    "odds": 1.52,
-    "exp_home": 0.58,
-    "exp_away": 1.66,
-    "exp_total": 2.24,
-    "over15": 66
-  },
-  {
-    "match_id": "mt_988360306",
-    "league": "Premier League",
-    "date": "2026-12-06T14:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Everton",
-    "away_team": "Fulham",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        0,
-        0,
-        1,
-        3,
-        0,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    "odds": 1.64,
-    "exp_home": 0.76,
-    "exp_away": 1.3,
-    "exp_total": 2.06,
-    "over15": 61
-  },
-  {
-    "match_id": "mt_899874365",
-    "league": "LaLiga",
-    "date": "2026-12-06T17:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Getafe",
-    "away_team": "Valencia",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        0,
-        1,
-        0,
-        3,
-        0,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        0,
-        1,
-        1,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.67,
-    "exp_home": 0.71,
-    "exp_away": 1.3,
-    "exp_total": 2.01,
-    "over15": 60
-  },
-  {
-    "match_id": "mt_200219581",
-    "league": "LaLiga",
-    "date": "2026-12-06T13:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Osasuna",
-    "away_team": "Elche",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        2,
-        2,
-        0,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        0,
-        0,
-        3,
-        0,
-        0,
-        1,
-        2
-      ]
-    },
-    "odds": 1.67,
-    "exp_home": 0.95,
-    "exp_away": 1.09,
-    "exp_total": 2.04,
-    "over15": 60
-  },
-  {
-    "match_id": "mt_899742727",
-    "league": "Premier League",
-    "date": "2026-12-06T16:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Tottenham Hotspur",
-    "away_team": "Arsenal",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 0.43,
-      "goals_list": [
-        3,
-        2,
-        2,
-        0,
-        2,
-        2,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        1,
-        2,
-        1,
-        1,
-        2,
-        2,
-        1
-      ]
-    },
-    "odds": 1.89,
-    "exp_home": 1.06,
-    "exp_away": 0.73,
-    "exp_total": 1.79,
-    "over15": 53
-  },
-  {
-    "match_id": "mt_644018089",
-    "league": "Premier League",
-    "date": "2026-12-06T14:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Newcastle United",
-    "away_team": "Sunderland",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        0,
-        2,
-        0,
-        1,
-        2,
-        1,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        1
-      ]
-    },
-    "odds": 2.0,
-    "exp_home": 1.16,
-    "exp_away": 0.53,
-    "exp_total": 1.69,
-    "over15": 50
-  },
-  {
-    "match_id": "mt_733509342",
-    "league": "Danish Superliga",
-    "date": "2026-12-07T18:00:00.000Z",
-    "date_key": "2026-12-07",
-    "home_team": "Viborg FF",
-    "away_team": "S\u00f8nderjyske Fodbold",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        2,
-        1,
-        1,
-        1,
-        2,
-        0,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        0,
-        4,
-        1,
-        0,
-        2,
-        1,
-        1
-      ]
-    },
-    "odds": 1.23,
-    "exp_home": 2.01,
-    "exp_away": 1.03,
-    "exp_total": 3.04,
-    "over15": 81
-  },
-  {
     "match_id": "mt_377145327",
     "league": "Serie A",
     "date": "2026-12-07T19:45:00.000Z",
@@ -2249,9 +35,9 @@
       ]
     },
     "odds": 1.27,
-    "exp_home": 1.86,
+    "exp_home": 1.85,
     "exp_away": 1.09,
-    "exp_total": 2.95,
+    "exp_total": 2.94,
     "over15": 79
   },
   {
@@ -2289,11 +75,11 @@
         0
       ]
     },
-    "odds": 1.28,
-    "exp_home": 1.17,
+    "odds": 1.3,
+    "exp_home": 1.16,
     "exp_away": 1.67,
-    "exp_total": 2.84,
-    "over15": 78
+    "exp_total": 2.83,
+    "over15": 77
   },
   {
     "match_id": "mt_899809522",
@@ -2337,88 +123,6 @@
     "over15": 67
   },
   {
-    "match_id": "mt_512726618",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-07T17:00:00.000Z",
-    "date_key": "2026-12-07",
-    "home_team": "Panetolikos",
-    "away_team": "Atromitos Athens",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.14,
-      "avg_conceded": 2.29,
-      "goals_list": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        1,
-        1,
-        1,
-        3,
-        0,
-        1,
-        0
-      ]
-    },
-    "odds": 1.52,
-    "exp_home": 0.6,
-    "exp_away": 1.64,
-    "exp_total": 2.24,
-    "over15": 66
-  },
-  {
-    "match_id": "mt_022357058",
-    "league": "Serie A",
-    "date": "2026-12-07T17:30:00.000Z",
-    "date_key": "2026-12-07",
-    "home_team": "Venezia",
-    "away_team": "Sassuolo",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        1,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 3.0,
-      "goals_list": [
-        2,
-        0,
-        2,
-        2,
-        0,
-        0,
-        0
-      ]
-    },
-    "odds": 1.54,
-    "exp_home": 1.26,
-    "exp_away": 0.94,
-    "exp_total": 2.2,
-    "over15": 65
-  },
-  {
     "match_id": "mt_895333537",
     "league": "Serie B",
     "date": "2026-12-08T16:15:00.000Z",
@@ -2427,119 +131,37 @@
     "away_team": "Juve Stabia",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 1.29,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.43,
       "goals_list": [
-        6,
         2,
         0,
         1,
         2,
         1,
+        2,
         2
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.57,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.71,
       "goals_list": [
-        1,
         0,
         2,
         1,
         0,
         1,
-        1
+        1,
+        2
       ]
     },
-    "odds": 1.25,
-    "exp_home": 2.03,
-    "exp_away": 0.98,
-    "exp_total": 3.01,
-    "over15": 80
-  },
-  {
-    "match_id": "mt_733654570",
-    "league": "Championship",
-    "date": "2026-12-08T20:00:00.000Z",
-    "date_key": "2026-12-08",
-    "home_team": "West Ham United",
-    "away_team": "Middlesbrough",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        2,
-        1,
-        3,
-        1,
-        1,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        5,
-        3,
-        0,
-        0,
-        2,
-        2,
-        0
-      ]
-    },
-    "odds": 1.27,
-    "exp_home": 0.97,
-    "exp_away": 1.98,
-    "exp_total": 2.95,
-    "over15": 79
-  },
-  {
-    "match_id": "mt_739444947",
-    "league": "Serie B",
-    "date": "2026-12-08T11:30:00.000Z",
-    "date_key": "2026-12-08",
-    "home_team": "Benevento",
-    "away_team": "Padova",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        3,
-        1,
-        0,
-        1,
-        1,
-        5,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        1,
-        2,
-        1,
-        2,
-        1,
-        1,
-        0
-      ]
-    },
-    "odds": 1.33,
-    "exp_home": 1.46,
-    "exp_away": 1.26,
-    "exp_total": 2.72,
-    "over15": 75
+    "odds": 1.28,
+    "exp_home": 1.68,
+    "exp_away": 1.16,
+    "exp_total": 2.84,
+    "over15": 78
   },
   {
     "match_id": "mt_024111424",
@@ -2550,57 +172,57 @@
     "away_team": "Mantova",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.86,
+      "avg_scored": 1.0,
+      "avg_conceded": 2.0,
       "goals_list": [
-        2,
         1,
         1,
         1,
         2,
         0,
+        1,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.0,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.29,
       "goals_list": [
-        1,
         0,
         1,
         0,
         1,
         3,
+        2,
         2
       ]
     },
-    "odds": 1.39,
-    "exp_home": 0.99,
-    "exp_away": 1.53,
-    "exp_total": 2.52,
-    "over15": 72
+    "odds": 1.28,
+    "exp_home": 1.08,
+    "exp_away": 1.76,
+    "exp_total": 2.84,
+    "over15": 78
   },
   {
-    "match_id": "mt_150999054",
+    "match_id": "mt_739444947",
     "league": "Serie B",
-    "date": "2026-12-08T14:00:00.000Z",
+    "date": "2026-12-08T11:30:00.000Z",
     "date_key": "2026-12-08",
-    "home_team": "Carrarese",
-    "away_team": "Pisa",
+    "home_team": "Benevento",
+    "away_team": "Padova",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.14,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.71,
       "goals_list": [
         1,
-        2,
-        0,
         0,
         1,
         1,
-        3
+        5,
+        0,
+        1
       ]
     },
     "away_form": {
@@ -2608,61 +230,20 @@
       "avg_scored": 1.14,
       "avg_conceded": 1.43,
       "goals_list": [
-        1,
-        3,
-        0,
         2,
         1,
+        2,
         1,
-        0
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 1.26,
-    "exp_away": 1.08,
-    "exp_total": 2.34,
-    "over15": 68
-  },
-  {
-    "match_id": "mt_378666874",
-    "league": "Serie B",
-    "date": "2026-12-08T18:30:00.000Z",
-    "date_key": "2026-12-08",
-    "home_team": "Sampdoria",
-    "away_team": "Modena",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.0,
-      "goals_list": [
         1,
         0,
-        2,
-        1,
-        3,
-        2,
         1
       ]
     },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.43,
-      "goals_list": [
-        3,
-        2,
-        1,
-        2,
-        2,
-        1,
-        3
-      ]
-    },
-    "odds": 1.54,
-    "exp_home": 0.74,
-    "exp_away": 1.49,
-    "exp_total": 2.23,
-    "over15": 65
+    "odds": 1.3,
+    "exp_home": 1.37,
+    "exp_away": 1.44,
+    "exp_total": 2.81,
+    "over15": 77
   },
   {
     "match_id": "mt_988327224",
@@ -2673,37 +254,160 @@
     "away_team": "Watford",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.14,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.29,
       "goals_list": [
-        0,
         3,
         3,
         2,
         0,
         2,
-        2
+        2,
+        1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.29,
+      "avg_scored": 0.57,
+      "avg_conceded": 1.43,
       "goals_list": [
-        0,
         2,
         1,
         0,
         0,
         0,
+        0,
+        1
+      ]
+    },
+    "odds": 1.39,
+    "exp_home": 1.74,
+    "exp_away": 0.78,
+    "exp_total": 2.52,
+    "over15": 72
+  },
+  {
+    "match_id": "mt_378666874",
+    "league": "Serie B",
+    "date": "2026-12-08T18:30:00.000Z",
+    "date_key": "2026-12-08",
+    "home_team": "Sampdoria",
+    "away_team": "Modena",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        0,
+        2,
+        1,
+        3,
+        2,
+        1,
         0
       ]
     },
-    "odds": 1.59,
-    "exp_home": 1.52,
-    "exp_away": 0.63,
-    "exp_total": 2.15,
-    "over15": 63
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 0.43,
+      "goals_list": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        3
+      ]
+    },
+    "odds": 1.49,
+    "exp_home": 0.68,
+    "exp_away": 1.62,
+    "exp_total": 2.3,
+    "over15": 67
+  },
+  {
+    "match_id": "mt_150999054",
+    "league": "Serie B",
+    "date": "2026-12-08T14:00:00.000Z",
+    "date_key": "2026-12-08",
+    "home_team": "Carrarese",
+    "away_team": "Pisa",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        2,
+        0,
+        0,
+        1,
+        1,
+        3,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        3,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    "odds": 1.52,
+    "exp_home": 1.27,
+    "exp_away": 0.98,
+    "exp_total": 2.25,
+    "over15": 66
+  },
+  {
+    "match_id": "mt_733654570",
+    "league": "Championship",
+    "date": "2026-12-08T20:00:00.000Z",
+    "date_key": "2026-12-08",
+    "home_team": "West Ham United",
+    "away_team": "Middlesbrough",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        1,
+        3,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        3,
+        0,
+        0,
+        2,
+        2,
+        0,
+        1
+      ]
+    },
+    "odds": 1.56,
+    "exp_home": 0.88,
+    "exp_away": 1.31,
+    "exp_total": 2.19,
+    "over15": 64
   },
   {
     "match_id": "mt_511948367",
@@ -2714,78 +418,37 @@
     "away_team": "Charlton Athletic",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 0.71,
+      "avg_scored": 1.0,
+      "avg_conceded": 0.57,
       "goals_list": [
         0,
-        0,
         2,
+        1,
         1,
         1,
         1,
         1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        1,
-        0,
-        0,
-        2,
-        1,
-        4,
-        0
-      ]
-    },
-    "odds": 1.75,
-    "exp_home": 1.11,
-    "exp_away": 0.79,
-    "exp_total": 1.9,
-    "over15": 57
-  },
-  {
-    "match_id": "mt_733654027",
-    "league": "Championship",
-    "date": "2026-12-09T20:00:00.000Z",
-    "date_key": "2026-12-09",
-    "home_team": "Southampton",
-    "away_team": "Burnley",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        3,
-        4,
-        1,
-        0,
-        2,
-        1,
-        2
       ]
     },
     "away_form": {
       "n_games": 7,
       "avg_scored": 1.29,
-      "avg_conceded": 2.0,
+      "avg_conceded": 1.29,
       "goals_list": [
-        1,
         0,
+        0,
+        2,
         1,
         4,
-        2,
         0,
-        1
+        2
       ]
     },
-    "odds": 1.2,
-    "exp_home": 2.22,
-    "exp_away": 0.97,
-    "exp_total": 3.19,
-    "over15": 83
+    "odds": 1.82,
+    "exp_home": 1.06,
+    "exp_away": 0.78,
+    "exp_total": 1.84,
+    "over15": 55
   },
   {
     "match_id": "mt_378442340",
@@ -2871,36 +534,77 @@
     "home_form": {
       "n_games": 7,
       "avg_scored": 2.43,
-      "avg_conceded": 1.43,
+      "avg_conceded": 1.57,
       "goals_list": [
-        2,
         3,
         3,
         1,
         1,
         4,
-        3
+        3,
+        2
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.43,
+      "avg_scored": 1.57,
       "avg_conceded": 0.71,
       "goals_list": [
-        0,
         2,
         2,
         4,
         0,
         0,
+        2,
+        1
+      ]
+    },
+    "odds": 1.22,
+    "exp_home": 1.42,
+    "exp_away": 1.69,
+    "exp_total": 3.11,
+    "over15": 82
+  },
+  {
+    "match_id": "mt_377416251",
+    "league": "Championship",
+    "date": "2026-12-09T19:45:00.000Z",
+    "date_key": "2026-12-09",
+    "home_team": "Derby County",
+    "away_team": "Bristol City",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 2.43,
+      "goals_list": [
+        3,
+        1,
+        0,
+        0,
+        1,
+        0,
         2
       ]
     },
-    "odds": 1.28,
-    "exp_home": 1.42,
-    "exp_away": 1.47,
-    "exp_total": 2.89,
-    "over15": 78
+    "odds": 1.27,
+    "exp_home": 1.38,
+    "exp_away": 1.52,
+    "exp_total": 2.9,
+    "over15": 79
   },
   {
     "match_id": "mt_981777187",
@@ -2911,16 +615,16 @@
     "away_team": "S\u00fcdtirol",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.29,
+      "avg_scored": 1.14,
+      "avg_conceded": 2.14,
       "goals_list": [
-        0,
         1,
         2,
         2,
         0,
         0,
-        2
+        2,
+        1
       ]
     },
     "away_form": {
@@ -2928,19 +632,60 @@
       "avg_scored": 0.86,
       "avg_conceded": 1.71,
       "goals_list": [
-        1,
         0,
         1,
         2,
         1,
         1,
-        0
+        0,
+        1
+      ]
+    },
+    "odds": 1.28,
+    "exp_home": 1.44,
+    "exp_away": 1.43,
+    "exp_total": 2.87,
+    "over15": 78
+  },
+  {
+    "match_id": "mt_733654027",
+    "league": "Championship",
+    "date": "2026-12-09T20:00:00.000Z",
+    "date_key": "2026-12-09",
+    "home_team": "Southampton",
+    "away_team": "Burnley",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        4,
+        1,
+        0,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        0,
+        1,
+        4,
+        2,
+        0,
+        1,
+        1
       ]
     },
     "odds": 1.3,
-    "exp_home": 1.32,
-    "exp_away": 1.5,
-    "exp_total": 2.82,
+    "exp_home": 1.64,
+    "exp_away": 1.14,
+    "exp_total": 2.78,
     "over15": 77
   },
   {
@@ -3020,6 +765,88 @@
     "over15": 70
   },
   {
+    "match_id": "mt_512888211",
+    "league": "Serie B",
+    "date": "2026-12-09T18:00:00.000Z",
+    "date_key": "2026-12-09",
+    "home_team": "Hellas Verona",
+    "away_team": "Avellino",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        1,
+        3,
+        0,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        1,
+        2,
+        1,
+        4,
+        1,
+        1,
+        1
+      ]
+    },
+    "odds": 1.47,
+    "exp_home": 0.98,
+    "exp_away": 1.35,
+    "exp_total": 2.33,
+    "over15": 68
+  },
+  {
+    "match_id": "mt_200175893",
+    "league": "Championship",
+    "date": "2026-12-09T19:45:00.000Z",
+    "date_key": "2026-12-09",
+    "home_team": "Lincoln City",
+    "away_team": "Stoke City",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.57,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 0.57,
+      "goals_list": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    "odds": 1.49,
+    "exp_home": 0.48,
+    "exp_away": 1.84,
+    "exp_total": 2.32,
+    "over15": 67
+  },
+  {
     "match_id": "mt_206555609",
     "league": "Serie B",
     "date": "2026-12-09T19:00:00.000Z",
@@ -3029,77 +856,36 @@
     "home_form": {
       "n_games": 7,
       "avg_scored": 1.57,
-      "avg_conceded": 1.71,
+      "avg_conceded": 1.0,
       "goals_list": [
-        1,
         1,
         1,
         0,
         3,
         3,
-        2
+        2,
+        1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.43,
+      "avg_scored": 0.57,
       "avg_conceded": 1.43,
       "goals_list": [
-        0,
         1,
         0,
         0,
         0,
         2,
-        0
+        0,
+        1
       ]
     },
-    "odds": 1.43,
+    "odds": 1.52,
     "exp_home": 1.58,
-    "exp_away": 0.84,
-    "exp_total": 2.42,
-    "over15": 70
-  },
-  {
-    "match_id": "mt_377416251",
-    "league": "Championship",
-    "date": "2026-12-09T19:45:00.000Z",
-    "date_key": "2026-12-09",
-    "home_team": "Derby County",
-    "away_team": "Bristol City",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        1,
-        1,
-        0,
-        3,
-        0,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        0,
-        3,
-        1,
-        0,
-        0,
-        1,
-        0
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 1.12,
-    "exp_away": 1.25,
-    "exp_total": 2.37,
-    "over15": 68
+    "exp_away": 0.66,
+    "exp_total": 2.24,
+    "over15": 66
   },
   {
     "match_id": "mt_378666862",
@@ -3113,75 +899,34 @@
       "avg_scored": 0.43,
       "avg_conceded": 1.43,
       "goals_list": [
-        0,
         1,
         0,
         0,
         1,
         0,
-        1
+        1,
+        0
       ]
     },
     "away_form": {
       "n_games": 7,
       "avg_scored": 1.71,
-      "avg_conceded": 1.0,
+      "avg_conceded": 0.86,
       "goals_list": [
-        0,
         2,
         1,
         1,
         2,
         5,
-        1
+        1,
+        0
       ]
     },
-    "odds": 1.52,
-    "exp_home": 0.58,
+    "odds": 1.54,
+    "exp_home": 0.53,
     "exp_away": 1.68,
-    "exp_total": 2.26,
-    "over15": 66
-  },
-  {
-    "match_id": "mt_200175893",
-    "league": "Championship",
-    "date": "2026-12-09T19:45:00.000Z",
-    "date_key": "2026-12-09",
-    "home_team": "Lincoln City",
-    "away_team": "Stoke City",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        4,
-        1,
-        0,
-        1,
-        0,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.57,
-      "goals_list": [
-        0,
-        2,
-        2,
-        2,
-        1,
-        2,
-        0
-      ]
-    },
-    "odds": 1.59,
-    "exp_home": 0.6,
-    "exp_away": 1.52,
-    "exp_total": 2.12,
-    "over15": 63
+    "exp_total": 2.21,
+    "over15": 65
   },
   {
     "match_id": "mt_466280157",
@@ -3195,116 +940,34 @@
       "avg_scored": 1.43,
       "avg_conceded": 1.14,
       "goals_list": [
-        1,
         0,
         2,
         1,
         1,
         4,
+        1,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.86,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.0,
       "goals_list": [
-        2,
         0,
         3,
         1,
         1,
         1,
+        0,
         0
       ]
     },
-    "odds": 1.61,
-    "exp_home": 1.04,
-    "exp_away": 1.05,
-    "exp_total": 2.09,
-    "over15": 62
-  },
-  {
-    "match_id": "mt_512888211",
-    "league": "Serie B",
-    "date": "2026-12-09T18:00:00.000Z",
-    "date_key": "2026-12-09",
-    "home_team": "Hellas Verona",
-    "away_team": "Avellino",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
-        1,
-        3,
-        0,
-        0,
-        1,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        0,
-        1,
-        2,
-        1,
-        4,
-        1,
-        1
-      ]
-    },
-    "odds": 1.64,
-    "exp_home": 0.9,
-    "exp_away": 1.16,
-    "exp_total": 2.06,
-    "over15": 61
-  },
-  {
-    "match_id": "mt_988311838",
-    "league": "Ligue 2",
-    "date": "2026-12-11T19:00:00.000Z",
-    "date_key": "2026-12-11",
-    "home_team": "Stade Lavallois",
-    "away_team": "USL Dunkerque",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        1,
-        2,
-        3,
-        0,
-        1,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        0,
-        3,
-        1,
-        0,
-        3,
-        3
-      ]
-    },
-    "odds": 1.35,
-    "exp_home": 1.17,
-    "exp_away": 1.46,
-    "exp_total": 2.63,
-    "over15": 74
+    "odds": 1.67,
+    "exp_home": 1.14,
+    "exp_away": 0.88,
+    "exp_total": 2.02,
+    "over15": 60
   },
   {
     "match_id": "mt_200166015",
@@ -3315,16 +978,16 @@
     "away_team": "Rodez AF",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.0,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.14,
       "goals_list": [
-        1,
         1,
         2,
         1,
         0,
         3,
-        1
+        1,
+        4
       ]
     },
     "away_form": {
@@ -3341,93 +1004,93 @@
         3
       ]
     },
-    "odds": 1.35,
-    "exp_home": 1.56,
-    "exp_away": 1.07,
-    "exp_total": 2.63,
-    "over15": 74
+    "odds": 1.23,
+    "exp_home": 1.9,
+    "exp_away": 1.16,
+    "exp_total": 3.06,
+    "over15": 81
   },
   {
-    "match_id": "mt_899703638",
-    "league": "Championship",
-    "date": "2026-12-11T20:00:00.000Z",
+    "match_id": "mt_984076119",
+    "league": "MLS",
+    "date": "2026-12-11T22:00:00.000Z",
     "date_key": "2026-12-11",
-    "home_team": "Bolton Wanderers",
-    "away_team": "Wrexham",
+    "home_team": "Vancouver Whitecaps",
+    "away_team": "St.Louis City",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 2.43,
-      "goals_list": [
-        1,
-        2,
-        1,
-        1,
-        1,
-        1,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
+      "avg_scored": 2.57,
       "avg_conceded": 0.71,
       "goals_list": [
         0,
-        0,
+        4,
+        5,
+        2,
         2,
         1,
-        1,
-        1,
-        1
-      ]
-    },
-    "odds": 1.39,
-    "exp_home": 0.99,
-    "exp_away": 1.55,
-    "exp_total": 2.54,
-    "over15": 72
-  },
-  {
-    "match_id": "mt_511922192",
-    "league": "Ligue 2",
-    "date": "2026-12-11T19:00:00.000Z",
-    "date_key": "2026-12-11",
-    "home_team": "Nantes",
-    "away_team": "Annecy FC",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        2,
-        0,
-        2,
-        0,
-        1,
-        2,
-        1
+        4
       ]
     },
     "away_form": {
       "n_games": 7,
       "avg_scored": 1.43,
-      "avg_conceded": 1.86,
+      "avg_conceded": 1.43,
       "goals_list": [
-        1,
-        1,
+        2,
+        0,
         1,
         3,
-        0,
-        0,
-        4
+        1,
+        1,
+        2
       ]
     },
-    "odds": 1.39,
-    "exp_home": 1.52,
-    "exp_away": 1.04,
-    "exp_total": 2.56,
-    "over15": 72
+    "odds": 1.25,
+    "exp_home": 2.1,
+    "exp_away": 0.9,
+    "exp_total": 3.0,
+    "over15": 80
+  },
+  {
+    "match_id": "mt_899755968",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Guingamp",
+    "away_team": "Dijon",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        4,
+        2,
+        1,
+        3,
+        1,
+        0,
+        0
+      ]
+    },
+    "odds": 1.27,
+    "exp_home": 1.36,
+    "exp_away": 1.56,
+    "exp_total": 2.92,
+    "over15": 79
   },
   {
     "match_id": "mt_644601489",
@@ -3439,15 +1102,15 @@
     "home_form": {
       "n_games": 7,
       "avg_scored": 0.86,
-      "avg_conceded": 1.0,
+      "avg_conceded": 1.29,
       "goals_list": [
-        0,
         0,
         3,
         0,
         0,
         1,
-        2
+        2,
+        0
       ]
     },
     "away_form": {
@@ -3464,11 +1127,175 @@
         4
       ]
     },
-    "odds": 1.41,
-    "exp_home": 1.23,
-    "exp_away": 1.26,
-    "exp_total": 2.49,
-    "over15": 71
+    "odds": 1.33,
+    "exp_home": 1.22,
+    "exp_away": 1.48,
+    "exp_total": 2.7,
+    "over15": 75
+  },
+  {
+    "match_id": "mt_511922192",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Nantes",
+    "away_team": "Annecy FC",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        1,
+        3,
+        0,
+        0,
+        4,
+        3
+      ]
+    },
+    "odds": 1.33,
+    "exp_home": 1.48,
+    "exp_away": 1.19,
+    "exp_total": 2.67,
+    "over15": 75
+  },
+  {
+    "match_id": "mt_733699361",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Nancy",
+    "away_team": "Clermont Foot",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 0.29,
+      "goals_list": [
+        1,
+        2,
+        1,
+        4,
+        1,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 2.29,
+      "goals_list": [
+        2,
+        3,
+        0,
+        1,
+        1,
+        2,
+        0
+      ]
+    },
+    "odds": 1.33,
+    "exp_home": 2.08,
+    "exp_away": 0.59,
+    "exp_total": 2.67,
+    "over15": 75
+  },
+  {
+    "match_id": "mt_899703638",
+    "league": "Championship",
+    "date": "2026-12-11T20:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Bolton Wanderers",
+    "away_team": "Wrexham",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        4,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 0.57,
+      "goals_list": [
+        0,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "odds": 1.45,
+    "exp_home": 1.01,
+    "exp_away": 1.37,
+    "exp_total": 2.38,
+    "over15": 69
+  },
+  {
+    "match_id": "mt_377317805",
+    "league": "Liga Portugal Betclic",
+    "date": "2026-12-11T20:15:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Acad\u00e9mico Viseu FC",
+    "away_team": "FC Arouca",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        2,
+        2,
+        2,
+        2,
+        0,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    "odds": 1.59,
+    "exp_home": 1.05,
+    "exp_away": 1.07,
+    "exp_total": 2.12,
+    "over15": 63
   },
   {
     "match_id": "mt_899837953",
@@ -3479,160 +1306,160 @@
     "away_team": "FC Schalke 04",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        3,
-        1,
-        0,
-        1,
-        3,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 2.14,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.43,
       "goals_list": [
         1,
         0,
-        0,
-        0,
-        1,
-        0,
-        1
-      ]
-    },
-    "odds": 1.49,
-    "exp_home": 1.54,
-    "exp_away": 0.77,
-    "exp_total": 2.31,
-    "over15": 67
-  },
-  {
-    "match_id": "mt_890246783",
-    "league": "Swiss Super League",
-    "date": "2026-12-12T17:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "FC St. Gallen 1879",
-    "away_team": "FC Vaduz",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        3,
-        1,
-        0,
-        2,
-        5,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 2.0,
-      "goals_list": [
         1,
         3,
-        1,
-        2,
         0,
-        2,
+        0,
         2
       ]
     },
-    "odds": 1.2,
-    "exp_home": 1.98,
-    "exp_away": 1.21,
-    "exp_total": 3.19,
-    "over15": 83
-  },
-  {
-    "match_id": "mt_377416220",
-    "league": "Championship",
-    "date": "2026-12-12T15:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Sheffield United",
-    "away_team": "Burnley",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
-        1,
-        3,
-        1,
-        4,
-        1,
-        1
-      ]
-    },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
+      "avg_scored": 0.29,
       "avg_conceded": 2.0,
       "goals_list": [
+        0,
+        0,
+        0,
         1,
         0,
         1,
-        4,
-        2,
-        0,
-        1
+        0
       ]
     },
-    "odds": 1.22,
-    "exp_home": 2.08,
-    "exp_away": 1.05,
-    "exp_total": 3.13,
-    "over15": 82
+    "odds": 1.69,
+    "exp_home": 1.35,
+    "exp_away": 0.63,
+    "exp_total": 1.98,
+    "over15": 59
   },
   {
-    "match_id": "mt_377364780",
+    "match_id": "mt_155198500",
     "league": "Bundesliga",
     "date": "2026-12-12T14:30:00.000Z",
     "date_key": "2026-12-12",
-    "home_team": "Borussia Dortmund",
-    "away_team": "FC Augsburg",
+    "home_team": "1. FC K\u00f6ln",
+    "away_team": "RB Leipzig",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
+      "avg_scored": 1.14,
       "avg_conceded": 1.0,
       "goals_list": [
-        2,
+        0,
         0,
         1,
+        1,
+        1,
+        5,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.86,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        4,
+        2,
+        5,
+        5,
+        2,
+        1
+      ]
+    },
+    "odds": 1.2,
+    "exp_home": 1.46,
+    "exp_away": 1.78,
+    "exp_total": 3.24,
+    "over15": 83
+  },
+  {
+    "match_id": "mt_735120673",
+    "league": "Swiss Super League",
+    "date": "2026-12-12T19:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Young Boys",
+    "away_team": "FC Lausanne-Sport",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.14,
+      "avg_conceded": 1.29,
+      "goals_list": [
         2,
         2,
+        3,
+        3,
+        3,
         1,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 2.29,
-      "avg_conceded": 2.14,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.71,
       "goals_list": [
-        2,
-        3,
+        0,
+        0,
+        4,
         1,
-        1,
         2,
-        3,
-        4
+        0,
+        2
       ]
     },
     "odds": 1.22,
-    "exp_home": 1.66,
-    "exp_away": 1.49,
-    "exp_total": 3.15,
+    "exp_home": 1.97,
+    "exp_away": 1.15,
+    "exp_total": 3.12,
     "over15": 82
+  },
+  {
+    "match_id": "mt_644092501",
+    "league": "Championship",
+    "date": "2026-12-12T15:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "West Ham United",
+    "away_team": "Bristol City",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        1,
+        3,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 2.43,
+      "goals_list": [
+        3,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    "odds": 1.23,
+    "exp_home": 1.83,
+    "exp_away": 1.21,
+    "exp_total": 3.04,
+    "over15": 81
   },
   {
     "match_id": "mt_155799404",
@@ -3644,15 +1471,15 @@
     "home_form": {
       "n_games": 7,
       "avg_scored": 1.57,
-      "avg_conceded": 0.86,
+      "avg_conceded": 0.71,
       "goals_list": [
-        0,
         4,
         1,
         1,
         1,
         3,
-        1
+        1,
+        0
       ]
     },
     "away_form": {
@@ -3670,132 +1497,214 @@
       ]
     },
     "odds": 1.23,
-    "exp_home": 2.42,
-    "exp_away": 0.66,
-    "exp_total": 3.08,
+    "exp_home": 2.44,
+    "exp_away": 0.6,
+    "exp_total": 3.04,
     "over15": 81
   },
   {
-    "match_id": "mt_024111443",
-    "league": "Serie B",
-    "date": "2026-12-12T14:00:00.000Z",
+    "match_id": "mt_377266572",
+    "league": "Eredivisie",
+    "date": "2026-12-12T15:30:00.000Z",
     "date_key": "2026-12-12",
-    "home_team": "Pisa",
-    "away_team": "Ascoli",
+    "home_team": "FC Utrecht",
+    "away_team": "Fortuna Sittard",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.43,
+      "avg_scored": 1.86,
+      "avg_conceded": 2.71,
       "goals_list": [
+        2,
         1,
-        3,
-        0,
+        2,
+        2,
+        2,
+        4,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        2,
+        1,
+        1,
         2,
         1,
         1,
         0
       ]
     },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        6,
-        2,
-        0,
-        1,
-        2,
-        1,
-        2
-      ]
-    },
     "odds": 1.23,
-    "exp_home": 1.17,
-    "exp_away": 1.89,
-    "exp_total": 3.06,
+    "exp_home": 1.25,
+    "exp_away": 1.78,
+    "exp_total": 3.03,
     "over15": 81
   },
   {
-    "match_id": "mt_733621641",
-    "league": "Premier League",
-    "date": "2026-12-12T17:30:00.000Z",
+    "match_id": "mt_890246783",
+    "league": "Swiss Super League",
+    "date": "2026-12-12T17:00:00.000Z",
     "date_key": "2026-12-12",
-    "home_team": "Manchester City",
-    "away_team": "Chelsea",
+    "home_team": "FC St. Gallen 1879",
+    "away_team": "FC Vaduz",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        3,
-        1,
-        0,
-        1,
-        1,
-        2,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        2,
-        0,
-        2,
-        0,
-        1,
-        2,
-        2
-      ]
-    },
-    "odds": 1.25,
-    "exp_home": 1.55,
-    "exp_away": 1.45,
-    "exp_total": 3.0,
-    "over15": 80
-  },
-  {
-    "match_id": "mt_733746393",
-    "league": "Bundesliga",
-    "date": "2026-12-12T17:30:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Borussia M'gladbach",
-    "away_team": "Eintracht Frankfurt",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.86,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.14,
       "goals_list": [
         1,
-        1,
-        3,
         0,
-        1,
+        2,
+        5,
+        2,
         0,
         3
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.71,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        3,
+        1,
+        2,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    "odds": 1.23,
+    "exp_home": 1.88,
+    "exp_away": 1.15,
+    "exp_total": 3.03,
+    "over15": 81
+  },
+  {
+    "match_id": "mt_468951224",
+    "league": "Swiss Super League",
+    "date": "2026-12-12T17:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "FC Z\u00fcrich",
+    "away_team": "Grasshopper Club Z\u00fcrich",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.29,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        4,
+        2,
+        5,
+        0,
+        2,
+        2,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.57,
       "goals_list": [
         0,
-        1,
         0,
-        3,
         2,
         1,
+        1,
+        2,
+        1
+      ]
+    },
+    "odds": 1.23,
+    "exp_home": 1.95,
+    "exp_away": 1.13,
+    "exp_total": 3.08,
+    "over15": 81
+  },
+  {
+    "match_id": "mt_466277621",
+    "league": "Ligue 2",
+    "date": "2026-12-12T13:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Red Star FC",
+    "away_team": "Grenoble Foot 38",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        3,
+        0,
+        1,
+        1,
+        0,
+        2,
         2
       ]
     },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        0,
+        0,
+        1,
+        1,
+        3,
+        0,
+        1
+      ]
+    },
+    "odds": 1.23,
+    "exp_home": 1.74,
+    "exp_away": 1.34,
+    "exp_total": 3.08,
+    "over15": 81
+  },
+  {
+    "match_id": "mt_200713212",
+    "league": "Serie A",
+    "date": "2026-12-12T17:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Lecce",
+    "away_team": "Sassuolo",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 3.0,
+      "goals_list": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
     "odds": 1.27,
-    "exp_home": 1.41,
-    "exp_away": 1.49,
-    "exp_total": 2.9,
+    "exp_home": 1.59,
+    "exp_away": 1.34,
+    "exp_total": 2.93,
     "over15": 79
   },
   {
@@ -3810,13 +1719,13 @@
       "avg_scored": 1.57,
       "avg_conceded": 2.0,
       "goals_list": [
-        3,
         4,
         0,
         1,
         1,
         0,
-        2
+        2,
+        3
       ]
     },
     "away_form": {
@@ -3840,45 +1749,209 @@
     "over15": 79
   },
   {
-    "match_id": "mt_466277621",
-    "league": "Ligue 2",
-    "date": "2026-12-12T13:00:00.000Z",
+    "match_id": "mt_733654069",
+    "league": "Championship",
+    "date": "2026-12-12T15:00:00.000Z",
     "date_key": "2026-12-12",
-    "home_team": "Red Star FC",
-    "away_team": "Grenoble Foot 38",
+    "home_team": "Wolverhampton",
+    "away_team": "Millwall",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.71,
+      "avg_scored": 2.14,
+      "avg_conceded": 0.57,
       "goals_list": [
         3,
+        2,
+        1,
+        2,
         3,
         0,
-        1,
+        4
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        4,
+        0,
+        0,
+        0,
         1,
         0,
         2
       ]
     },
-    "away_form": {
+    "odds": 1.28,
+    "exp_home": 2.19,
+    "exp_away": 0.66,
+    "exp_total": 2.85,
+    "over15": 78
+  },
+  {
+    "match_id": "mt_733621641",
+    "league": "Premier League",
+    "date": "2026-12-12T17:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Manchester City",
+    "away_team": "Chelsea",
+    "home_form": {
       "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.86,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.43,
       "goals_list": [
         1,
         0,
+        1,
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        0,
+        2,
+        0,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    "odds": 1.3,
+    "exp_home": 1.33,
+    "exp_away": 1.45,
+    "exp_total": 2.78,
+    "over15": 77
+  },
+  {
+    "match_id": "mt_377416220",
+    "league": "Championship",
+    "date": "2026-12-12T15:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Sheffield United",
+    "away_team": "Burnley",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        1,
+        3,
+        1,
+        4,
+        1,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        0,
+        1,
+        4,
+        2,
+        0,
+        1,
+        1
+      ]
+    },
+    "odds": 1.3,
+    "exp_home": 1.74,
+    "exp_away": 1.06,
+    "exp_total": 2.8,
+    "over15": 77
+  },
+  {
+    "match_id": "mt_733746393",
+    "league": "Bundesliga",
+    "date": "2026-12-12T17:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Borussia M'gladbach",
+    "away_team": "Eintracht Frankfurt",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        3,
+        0,
+        1,
+        0,
+        3,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        1,
+        0,
+        3,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "odds": 1.3,
+    "exp_home": 1.0,
+    "exp_away": 1.8,
+    "exp_total": 2.8,
+    "over15": 77
+  },
+  {
+    "match_id": "mt_022015225",
+    "league": "Bundesliga",
+    "date": "2026-12-12T14:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "VfB Stuttgart",
+    "away_team": "1. FC Union Berlin",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        0,
+        2,
+        4,
+        1,
+        0,
+        2,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 1.86,
+      "goals_list": [
         0,
         1,
         1,
-        3,
-        0
+        0,
+        1,
+        1,
+        1
       ]
     },
-    "odds": 1.27,
-    "exp_home": 1.77,
-    "exp_away": 1.19,
-    "exp_total": 2.96,
-    "over15": 79
+    "odds": 1.3,
+    "exp_home": 1.71,
+    "exp_away": 1.07,
+    "exp_total": 2.78,
+    "over15": 77
   },
   {
     "match_id": "mt_200270696",
@@ -3889,37 +1962,119 @@
     "away_team": "Rio Ave",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 0.57,
+      "avg_scored": 0.86,
       "avg_conceded": 2.57,
       "goals_list": [
-        0,
         1,
         1,
         1,
         0,
         0,
+        1,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    },
+    "odds": 1.3,
+    "exp_home": 1.19,
+    "exp_away": 1.63,
+    "exp_total": 2.82,
+    "over15": 77
+  },
+  {
+    "match_id": "mt_988936867",
+    "league": "LaLiga",
+    "date": "2026-12-12T13:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Levante UD",
+    "away_team": "Deportivo Alav\u00e9s",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        3,
+        1,
+        0,
+        0,
+        1,
+        1,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.0,
+      "avg_scored": 1.43,
       "avg_conceded": 1.86,
       "goals_list": [
-        3,
+        1,
+        1,
+        1,
         0,
         3,
+        2,
+        2
+      ]
+    },
+    "odds": 1.3,
+    "exp_home": 1.33,
+    "exp_away": 1.49,
+    "exp_total": 2.82,
+    "over15": 77
+  },
+  {
+    "match_id": "mt_981777118",
+    "league": "Serie B",
+    "date": "2026-12-12T14:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Mantova",
+    "away_team": "Benevento",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.29,
+      "goals_list": [
         0,
         1,
         0,
-        0
+        1,
+        3,
+        2,
+        2
       ]
     },
-    "odds": 1.28,
-    "exp_home": 1.02,
-    "exp_away": 1.82,
-    "exp_total": 2.84,
-    "over15": 78
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        0,
+        1,
+        1,
+        5,
+        0,
+        1
+      ]
+    },
+    "odds": 1.3,
+    "exp_home": 1.56,
+    "exp_away": 1.27,
+    "exp_total": 2.83,
+    "over15": 77
   },
   {
     "match_id": "mt_467000771",
@@ -3930,76 +2085,76 @@
     "away_team": "L.R. Vicenza",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
-        0,
-        2,
-        1,
-        3,
-        2,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        2,
-        1,
-        1,
-        1,
-        2,
-        0,
-        1
-      ]
-    },
-    "odds": 1.3,
-    "exp_home": 1.79,
-    "exp_away": 0.99,
-    "exp_total": 2.78,
-    "over15": 77
-  },
-  {
-    "match_id": "mt_644092501",
-    "league": "Championship",
-    "date": "2026-12-12T15:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "West Ham United",
-    "away_team": "Bristol City",
-    "home_form": {
-      "n_games": 7,
       "avg_scored": 1.29,
-      "avg_conceded": 1.86,
+      "avg_conceded": 1.14,
       "goals_list": [
+        0,
         2,
         1,
         3,
-        1,
-        1,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        0,
-        3,
-        1,
-        0,
-        0,
+        2,
         1,
         0
       ]
     },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1
+      ]
+    },
     "odds": 1.32,
-    "exp_home": 1.62,
-    "exp_away": 1.12,
+    "exp_home": 1.76,
+    "exp_away": 0.99,
+    "exp_total": 2.75,
+    "over15": 76
+  },
+  {
+    "match_id": "mt_024111443",
+    "league": "Serie B",
+    "date": "2026-12-12T14:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Pisa",
+    "away_team": "Ascoli",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        3,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        2,
+        0,
+        1,
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    "odds": 1.32,
+    "exp_home": 1.37,
+    "exp_away": 1.37,
     "exp_total": 2.74,
     "over15": 76
   },
@@ -4012,14 +2167,14 @@
     "away_team": "Derby County",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.29,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.71,
       "goals_list": [
-        2,
         0,
         1,
         2,
         2,
+        1,
         1,
         1
       ]
@@ -4030,142 +2185,101 @@
       "avg_conceded": 2.14,
       "goals_list": [
         1,
-        1,
         0,
         3,
         0,
         0,
-        0
+        0,
+        1
       ]
     },
-    "odds": 1.35,
-    "exp_home": 1.8,
-    "exp_away": 0.86,
-    "exp_total": 2.66,
-    "over15": 74
+    "odds": 1.33,
+    "exp_home": 1.65,
+    "exp_away": 1.05,
+    "exp_total": 2.7,
+    "over15": 75
   },
   {
-    "match_id": "mt_988936867",
-    "league": "LaLiga",
-    "date": "2026-12-12T13:00:00.000Z",
+    "match_id": "mt_377364780",
+    "league": "Bundesliga",
+    "date": "2026-12-12T14:30:00.000Z",
     "date_key": "2026-12-12",
-    "home_team": "Levante UD",
-    "away_team": "Deportivo Alav\u00e9s",
+    "home_team": "Borussia Dortmund",
+    "away_team": "FC Augsburg",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.43,
+      "avg_scored": 1.14,
+      "avg_conceded": 0.71,
       "goals_list": [
-        1,
-        3,
-        1,
         0,
-        0,
+        1,
+        2,
+        2,
+        1,
         1,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
+      "avg_scored": 2.29,
       "avg_conceded": 1.86,
       "goals_list": [
-        1,
-        1,
-        1,
-        1,
-        0,
         3,
+        1,
+        1,
+        2,
+        3,
+        4,
         2
       ]
     },
     "odds": 1.35,
-    "exp_home": 1.35,
-    "exp_away": 1.31,
-    "exp_total": 2.66,
+    "exp_home": 1.39,
+    "exp_away": 1.25,
+    "exp_total": 2.64,
     "over15": 74
   },
   {
-    "match_id": "mt_644018015",
-    "league": "Premier League",
-    "date": "2026-12-12T15:00:00.000Z",
+    "match_id": "mt_206555665",
+    "league": "Serie B",
+    "date": "2026-12-12T14:00:00.000Z",
     "date_key": "2026-12-12",
-    "home_team": "Ipswich Town",
-    "away_team": "Newcastle United",
+    "home_team": "Juve Stabia",
+    "away_team": "Padova",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        2,
-        1,
-        2,
-        1,
-        0,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.86,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.71,
       "goals_list": [
         0,
         2,
+        1,
         0,
         1,
-        2,
         1,
         2
       ]
     },
-    "odds": 1.41,
-    "exp_home": 0.9,
-    "exp_away": 1.59,
-    "exp_total": 2.49,
-    "over15": 71
-  },
-  {
-    "match_id": "mt_733654069",
-    "league": "Championship",
-    "date": "2026-12-12T15:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Wolverhampton",
-    "away_team": "Millwall",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 0.43,
-      "goals_list": [
-        1,
-        3,
-        2,
-        1,
-        2,
-        3,
-        0
-      ]
-    },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.86,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.43,
       "goals_list": [
+        2,
         1,
-        4,
-        0,
-        0,
-        0,
+        2,
         1,
-        0
+        1,
+        0,
+        1
       ]
     },
-    "odds": 1.41,
-    "exp_home": 1.98,
-    "exp_away": 0.53,
-    "exp_total": 2.51,
-    "over15": 71
+    "odds": 1.37,
+    "exp_home": 1.16,
+    "exp_away": 1.44,
+    "exp_total": 2.6,
+    "over15": 73
   },
   {
     "match_id": "mt_733753924",
@@ -4180,74 +2294,279 @@
       "avg_conceded": 2.29,
       "goals_list": [
         0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 0.86,
+      "goals_list": [
         0,
         1,
         1,
+        2,
         1,
+        2,
+        2
+      ]
+    },
+    "odds": 1.39,
+    "exp_home": 0.6,
+    "exp_away": 1.94,
+    "exp_total": 2.54,
+    "over15": 72
+  },
+  {
+    "match_id": "mt_466280172",
+    "league": "Championship",
+    "date": "2026-12-12T15:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Portsmouth",
+    "away_team": "Birmingham City",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        0,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        3,
+        3,
+        2,
+        0,
+        2,
+        2,
+        1
+      ]
+    },
+    "odds": 1.47,
+    "exp_home": 0.96,
+    "exp_away": 1.37,
+    "exp_total": 2.33,
+    "over15": 68
+  },
+  {
+    "match_id": "mt_155165035",
+    "league": "Liga Portugal Betclic",
+    "date": "2026-12-12T20:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Gil Vicente",
+    "away_team": "Sporting",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        4,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        2,
+        3,
+        1,
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "odds": 1.47,
+    "exp_home": 1.26,
+    "exp_away": 1.07,
+    "exp_total": 2.33,
+    "over15": 68
+  },
+  {
+    "match_id": "mt_644033400",
+    "league": "Ligue 2",
+    "date": "2026-12-12T13:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Pau FC",
+    "away_team": "Saint-\u00c9tienne",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        3,
+        2,
+        2,
+        3,
+        0,
+        1,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 0.43,
+      "goals_list": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        1,
+        0
+      ]
+    },
+    "odds": 1.47,
+    "exp_home": 0.94,
+    "exp_away": 1.39,
+    "exp_total": 2.33,
+    "over15": 68
+  },
+  {
+    "match_id": "mt_377405404",
+    "league": "Premier League",
+    "date": "2026-12-12T15:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Liverpool",
+    "away_team": "Leeds United",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        2,
+        0,
+        3,
+        4,
+        1,
+        2,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        0,
+        0,
+        1,
+        4,
+        3,
+        0,
+        2
+      ]
+    },
+    "odds": 1.49,
+    "exp_home": 1.18,
+    "exp_away": 1.14,
+    "exp_total": 2.32,
+    "over15": 67
+  },
+  {
+    "match_id": "mt_644018015",
+    "league": "Premier League",
+    "date": "2026-12-12T15:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Ipswich Town",
+    "away_team": "Newcastle United",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        1,
+        2,
+        1,
+        0,
+        2,
         0,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.71,
+      "avg_scored": 1.14,
+      "avg_conceded": 0.86,
       "goals_list": [
         2,
         0,
         1,
-        1,
         2,
         1,
-        2
+        2,
+        0
       ]
     },
-    "odds": 1.41,
-    "exp_home": 0.53,
-    "exp_away": 1.97,
-    "exp_total": 2.5,
-    "over15": 71
+    "odds": 1.49,
+    "exp_home": 0.82,
+    "exp_away": 1.5,
+    "exp_total": 2.32,
+    "over15": 67
   },
   {
-    "match_id": "mt_981777118",
-    "league": "Serie B",
-    "date": "2026-12-12T14:00:00.000Z",
+    "match_id": "mt_022587584",
+    "league": "Premier League",
+    "date": "2026-12-12T15:00:00.000Z",
     "date_key": "2026-12-12",
-    "home_team": "Mantova",
-    "away_team": "Benevento",
+    "home_team": "Fulham",
+    "away_team": "Brentford",
     "home_form": {
       "n_games": 7,
       "avg_scored": 1.14,
-      "avg_conceded": 1.0,
+      "avg_conceded": 1.14,
       "goals_list": [
         1,
-        0,
         1,
-        0,
         1,
-        3,
+        1,
+        1,
+        1,
         2
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.43,
+      "avg_scored": 1.86,
+      "avg_conceded": 0.71,
       "goals_list": [
-        3,
         1,
+        2,
         0,
+        4,
+        4,
         1,
-        1,
-        5,
-        0
+        1
       ]
     },
-    "odds": 1.41,
-    "exp_home": 1.26,
-    "exp_away": 1.24,
-    "exp_total": 2.5,
-    "over15": 71
+    "odds": 1.49,
+    "exp_home": 0.8,
+    "exp_away": 1.5,
+    "exp_total": 2.3,
+    "over15": 67
   },
   {
     "match_id": "mt_733654054",
@@ -4261,134 +2580,11 @@
       "avg_scored": 1.43,
       "avg_conceded": 1.14,
       "goals_list": [
-        1,
         0,
         2,
         1,
         1,
         4,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        5,
-        3,
-        0,
-        0,
-        2,
-        2,
-        0
-      ]
-    },
-    "odds": 1.43,
-    "exp_home": 1.04,
-    "exp_away": 1.4,
-    "exp_total": 2.44,
-    "over15": 70
-  },
-  {
-    "match_id": "mt_733561760",
-    "league": "Serie A",
-    "date": "2026-12-12T19:45:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Como",
-    "away_team": "Bologna",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.57,
-      "goals_list": [
-        3,
-        2,
-        3,
-        1,
-        0,
-        2,
-        3
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        1,
-        2,
-        4,
-        2,
-        2,
-        1,
-        0
-      ]
-    },
-    "odds": 1.43,
-    "exp_home": 1.52,
-    "exp_away": 0.93,
-    "exp_total": 2.45,
-    "over15": 70
-  },
-  {
-    "match_id": "mt_644033400",
-    "league": "Ligue 2",
-    "date": "2026-12-12T13:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Pau FC",
-    "away_team": "Saint-\u00c9tienne",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        2,
-        3,
-        2,
-        2,
-        3,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        2,
-        2,
-        1,
-        1,
-        0,
-        2,
-        1
-      ]
-    },
-    "odds": 1.43,
-    "exp_home": 1.14,
-    "exp_away": 1.28,
-    "exp_total": 2.42,
-    "over15": 70
-  },
-  {
-    "match_id": "mt_206555665",
-    "league": "Serie B",
-    "date": "2026-12-12T14:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Juve Stabia",
-    "away_team": "Padova",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        1,
-        0,
-        2,
-        1,
-        0,
         1,
         1
       ]
@@ -4396,309 +2592,22 @@
     "away_form": {
       "n_games": 7,
       "avg_scored": 1.14,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        1,
-        2,
-        1,
-        2,
-        1,
-        1,
-        0
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 0.98,
-    "exp_away": 1.35,
-    "exp_total": 2.33,
-    "over15": 68
-  },
-  {
-    "match_id": "mt_022015225",
-    "league": "Bundesliga",
-    "date": "2026-12-12T14:30:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "VfB Stuttgart",
-    "away_team": "1. FC Union Berlin",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        0,
-        2,
-        4,
-        1,
-        0,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        1,
-        0,
-        1,
-        1,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.49,
-    "exp_home": 1.51,
-    "exp_away": 0.78,
-    "exp_total": 2.29,
-    "over15": 67
-  },
-  {
-    "match_id": "mt_377405404",
-    "league": "Premier League",
-    "date": "2026-12-12T15:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Liverpool",
-    "away_team": "Leeds United",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        2,
-        2,
-        0,
-        3,
-        4,
-        1,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
       "avg_conceded": 0.86,
       "goals_list": [
-        1,
-        0,
-        0,
-        1,
-        4,
         3,
-        0
-      ]
-    },
-    "odds": 1.54,
-    "exp_home": 1.34,
-    "exp_away": 0.87,
-    "exp_total": 2.21,
-    "over15": 65
-  },
-  {
-    "match_id": "mt_466280172",
-    "league": "Championship",
-    "date": "2026-12-12T15:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Portsmouth",
-    "away_team": "Birmingham City",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        2,
-        0,
-        3,
-        1,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        0,
-        3,
-        3,
-        2,
-        0,
-        2,
-        2
-      ]
-    },
-    "odds": 1.54,
-    "exp_home": 1.05,
-    "exp_away": 1.18,
-    "exp_total": 2.23,
-    "over15": 65
-  },
-  {
-    "match_id": "mt_155165035",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-12T20:30:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Gil Vicente",
-    "away_team": "Sporting",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        1,
-        1,
-        2,
         0,
         0,
         2,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        1,
-        2,
-        3,
-        1,
-        2,
-        1,
-        0
-      ]
-    },
-    "odds": 1.56,
-    "exp_home": 1.25,
-    "exp_away": 0.94,
-    "exp_total": 2.19,
-    "over15": 64
-  },
-  {
-    "match_id": "mt_511948343",
-    "league": "Championship",
-    "date": "2026-12-12T12:30:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Queens Park Rangers",
-    "away_team": "Watford",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        5,
-        1,
-        1,
-        2,
-        1,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        2,
-        1,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    "odds": 1.59,
-    "exp_home": 1.52,
-    "exp_away": 0.63,
-    "exp_total": 2.15,
-    "over15": 63
-  },
-  {
-    "match_id": "mt_022587584",
-    "league": "Premier League",
-    "date": "2026-12-12T15:00:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Fulham",
-    "away_team": "Brentford",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        1,
         2,
         0,
-        4,
-        4,
         1
       ]
     },
     "odds": 1.61,
-    "exp_home": 0.82,
-    "exp_away": 1.27,
-    "exp_total": 2.09,
-    "over15": 62
-  },
-  {
-    "match_id": "mt_988327444",
-    "league": "Championship",
-    "date": "2026-12-12T12:30:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "Stoke City",
-    "away_team": "West Bromwich Albion",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.57,
-      "goals_list": [
-        0,
-        2,
-        2,
-        2,
-        1,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        3,
-        1,
-        3,
-        2,
-        3,
-        1
-      ]
-    },
-    "odds": 1.67,
-    "exp_home": 0.97,
+    "exp_home": 1.03,
     "exp_away": 1.05,
-    "exp_total": 2.02,
-    "over15": 60
+    "exp_total": 2.08,
+    "over15": 62
   },
   {
     "match_id": "mt_022058213",
@@ -4709,37 +2618,201 @@
     "away_team": "Rayo Vallecano",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
+      "avg_scored": 1.57,
       "avg_conceded": 1.0,
       "goals_list": [
         0,
-        0,
         2,
         0,
         2,
         2,
-        2
+        2,
+        3
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.86,
+      "avg_scored": 1.0,
       "avg_conceded": 1.0,
       "goals_list": [
-        1,
         1,
         0,
         3,
         0,
         0,
+        1,
+        2
+      ]
+    },
+    "odds": 1.64,
+    "exp_home": 1.18,
+    "exp_away": 0.88,
+    "exp_total": 2.06,
+    "over15": 61
+  },
+  {
+    "match_id": "mt_988327444",
+    "league": "Championship",
+    "date": "2026-12-12T12:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Stoke City",
+    "away_team": "West Bromwich Albion",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 0.57,
+      "goals_list": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        0,
         1
       ]
     },
-    "odds": 1.92,
-    "exp_home": 0.95,
-    "exp_away": 0.8,
-    "exp_total": 1.75,
-    "over15": 52
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.14,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        3,
+        1,
+        3,
+        2,
+        3,
+        1,
+        2
+      ]
+    },
+    "odds": 1.67,
+    "exp_home": 0.92,
+    "exp_away": 1.12,
+    "exp_total": 2.04,
+    "over15": 60
+  },
+  {
+    "match_id": "mt_733561760",
+    "league": "Serie A",
+    "date": "2026-12-12T19:45:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Como",
+    "away_team": "Bologna",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        2,
+        3,
+        1,
+        0,
+        2,
+        3,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        2,
+        4,
+        2,
+        2,
+        1,
+        0,
+        1
+      ]
+    },
+    "odds": 1.69,
+    "exp_home": 0.97,
+    "exp_away": 1.03,
+    "exp_total": 2.0,
+    "over15": 59
+  },
+  {
+    "match_id": "mt_511948343",
+    "league": "Championship",
+    "date": "2026-12-12T12:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Queens Park Rangers",
+    "away_team": "Watford",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.57,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "odds": 1.75,
+    "exp_home": 1.14,
+    "exp_away": 0.78,
+    "exp_total": 1.92,
+    "over15": 57
+  },
+  {
+    "match_id": "mt_739291137",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-12T16:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "APO Levadiakos",
+    "away_team": "Asteras Aktor",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        0,
+        0,
+        3,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.57,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    "odds": 1.75,
+    "exp_home": 1.27,
+    "exp_away": 0.66,
+    "exp_total": 1.93,
+    "over15": 57
   },
   {
     "match_id": "mt_377145348",
@@ -4776,380 +2849,11 @@
         0
       ]
     },
-    "odds": 1.92,
+    "odds": 1.96,
     "exp_home": 0.76,
-    "exp_away": 0.97,
-    "exp_total": 1.73,
-    "over15": 52
-  },
-  {
-    "match_id": "mt_739291137",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-12T17:30:00.000Z",
-    "date_key": "2026-12-12",
-    "home_team": "APO Levadiakos",
-    "away_team": "Asteras Aktor",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        0,
-        0,
-        0,
-        3,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        2,
-        1,
-        0,
-        1,
-        1,
-        0,
-        0
-      ]
-    },
-    "odds": 2.08,
-    "exp_home": 0.94,
-    "exp_away": 0.68,
-    "exp_total": 1.62,
-    "over15": 48
-  },
-  {
-    "match_id": "mt_466402664",
-    "league": "Bundesliga",
-    "date": "2026-12-13T16:30:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "TSG Hoffenheim",
-    "away_team": "FC Bayern M\u00fcnchen",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        2,
-        2,
-        3,
-        0,
-        2,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.29,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        6,
-        3,
-        2,
-        2,
-        1,
-        0
-      ]
-    },
-    "odds": 1.2,
-    "exp_home": 1.08,
-    "exp_away": 2.1,
-    "exp_total": 3.18,
-    "over15": 83
-  },
-  {
-    "match_id": "mt_899874948",
-    "league": "LaLiga",
-    "date": "2026-12-13T20:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Real Madrid",
-    "away_team": "Osasuna",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.71,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        4,
-        2,
-        3,
-        3,
-        2,
-        1,
-        4
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        2,
-        2,
-        0,
-        1,
-        1,
-        1,
-        1
-      ]
-    },
-    "odds": 1.2,
-    "exp_home": 2.43,
-    "exp_away": 0.78,
-    "exp_total": 3.21,
-    "over15": 83
-  },
-  {
-    "match_id": "mt_517326654",
-    "league": "Eliteserien",
-    "date": "2026-12-13T16:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Lillestr\u00f8m SK",
-    "away_team": "Troms\u00f8 IL",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.14,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        2,
-        2,
-        3,
-        1,
-        3,
-        2,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        1,
-        1,
-        1,
-        0,
-        0,
-        3,
-        2
-      ]
-    },
-    "odds": 1.2,
-    "exp_home": 2.37,
-    "exp_away": 0.86,
-    "exp_total": 3.23,
-    "over15": 83
-  },
-  {
-    "match_id": "mt_511496557",
-    "league": "Serie A",
-    "date": "2026-12-13T17:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Parma",
-    "away_team": "Fiorentina",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        0,
-        1,
-        0,
-        3,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        1,
-        1,
-        2,
-        4,
-        2,
-        0,
-        0
-      ]
-    },
-    "odds": 1.2,
-    "exp_home": 1.35,
-    "exp_away": 1.86,
-    "exp_total": 3.21,
-    "over15": 83
-  },
-  {
-    "match_id": "mt_466100967",
-    "league": "Eredivisie",
-    "date": "2026-12-13T15:45:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "AZ Alkmaar",
-    "away_team": "NEC Nijmegen",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        0,
-        2,
-        0,
-        0,
-        4,
-        5,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        1,
-        2,
-        2,
-        0,
-        3,
-        1,
-        0
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 1.74,
-    "exp_away": 1.37,
-    "exp_total": 3.11,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_206963369",
-    "league": "Stoiximan Super League",
-    "date": "2026-12-13T17:30:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "PAOK",
-    "away_team": "Panathinaikos",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        1,
-        2,
-        1,
-        2,
-        1,
-        4,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.29,
-      "avg_conceded": 0.43,
-      "goals_list": [
-        0,
-        5,
-        1,
-        2,
-        2,
-        2,
-        4
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 0.89,
-    "exp_away": 2.23,
-    "exp_total": 3.12,
-    "over15": 82
-  },
-  {
-    "match_id": "mt_511597168",
-    "league": "LaLiga",
-    "date": "2026-12-13T15:15:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Deportivo La Coru\u00f1a",
-    "away_team": "Athletic Club",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        2,
-        1,
-        0,
-        2,
-        0,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        1,
-        4,
-        2,
-        1,
-        0,
-        4
-      ]
-    },
-    "odds": 1.23,
-    "exp_home": 1.04,
-    "exp_away": 2.03,
-    "exp_total": 3.07,
-    "over15": 81
-  },
-  {
-    "match_id": "mt_644908663",
-    "league": "Serie A",
-    "date": "2026-12-13T19:45:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Napoli",
-    "away_team": "Milan",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        0,
-        3,
-        4,
-        0,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.57,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        3,
-        2,
-        2,
-        3,
-        2,
-        5,
-        1
-      ]
-    },
-    "odds": 1.23,
-    "exp_home": 1.22,
-    "exp_away": 1.85,
-    "exp_total": 3.07,
-    "over15": 81
+    "exp_away": 0.96,
+    "exp_total": 1.72,
+    "over15": 51
   },
   {
     "match_id": "mt_988928162",
@@ -5174,64 +2878,23 @@
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.57,
+      "avg_scored": 1.86,
       "avg_conceded": 1.71,
       "goals_list": [
-        1,
         4,
         1,
         4,
         0,
         1,
-        0
-      ]
-    },
-    "odds": 1.27,
-    "exp_home": 1.57,
-    "exp_away": 1.34,
-    "exp_total": 2.91,
-    "over15": 79
-  },
-  {
-    "match_id": "mt_512888222",
-    "league": "Serie B",
-    "date": "2026-12-13T18:30:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Modena",
-    "away_team": "Catanzaro",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.43,
-      "goals_list": [
-        3,
-        2,
-        1,
-        2,
-        2,
-        1,
+        0,
         3
       ]
     },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        1,
-        1,
-        1,
-        0,
-        3,
-        3,
-        2
-      ]
-    },
-    "odds": 1.27,
-    "exp_home": 2.16,
-    "exp_away": 0.79,
-    "exp_total": 2.95,
-    "over15": 79
+    "odds": 1.23,
+    "exp_home": 1.54,
+    "exp_away": 1.52,
+    "exp_total": 3.06,
+    "over15": 81
   },
   {
     "match_id": "mt_895333598",
@@ -5242,37 +2905,406 @@
     "away_team": "Empoli",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.43,
+      "avg_scored": 1.57,
       "avg_conceded": 0.86,
       "goals_list": [
-        0,
         1,
         2,
         1,
         4,
+        1,
         1,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.29,
+      "avg_scored": 1.14,
+      "avg_conceded": 2.14,
       "goals_list": [
-        0,
         1,
         2,
         2,
         0,
         0,
+        2,
+        1
+      ]
+    },
+    "odds": 1.23,
+    "exp_home": 2.14,
+    "exp_away": 0.9,
+    "exp_total": 3.04,
+    "over15": 81
+  },
+  {
+    "match_id": "mt_733746376",
+    "league": "Bundesliga",
+    "date": "2026-12-13T14:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "1. FSV Mainz 05",
+    "away_team": "SC Freiburg",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    "odds": 1.25,
+    "exp_home": 1.33,
+    "exp_away": 1.68,
+    "exp_total": 3.01,
+    "over15": 80
+  },
+  {
+    "match_id": "mt_511597168",
+    "league": "LaLiga",
+    "date": "2026-12-13T15:15:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Deportivo La Coru\u00f1a",
+    "away_team": "Athletic Club",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        0,
+        2,
+        0,
+        1,
+        1,
         2
       ]
     },
-    "odds": 1.27,
-    "exp_home": 2.1,
-    "exp_away": 0.83,
-    "exp_total": 2.93,
-    "over15": 79
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        1,
+        4,
+        2,
+        1,
+        0,
+        4,
+        1
+      ]
+    },
+    "odds": 1.25,
+    "exp_home": 1.1,
+    "exp_away": 1.91,
+    "exp_total": 3.01,
+    "over15": 80
+  },
+  {
+    "match_id": "mt_511496557",
+    "league": "Serie A",
+    "date": "2026-12-13T17:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Parma",
+    "away_team": "Fiorentina",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        1,
+        0,
+        3,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        1,
+        1,
+        2,
+        4,
+        2,
+        0,
+        0
+      ]
+    },
+    "odds": 1.25,
+    "exp_home": 1.34,
+    "exp_away": 1.67,
+    "exp_total": 3.01,
+    "over15": 80
+  },
+  {
+    "match_id": "mt_200219055",
+    "league": "LaLiga",
+    "date": "2026-12-13T17:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Real Sociedad",
+    "away_team": "Getafe",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 2.43,
+      "goals_list": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.57,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "odds": 1.28,
+    "exp_home": 1.65,
+    "exp_away": 1.21,
+    "exp_total": 2.86,
+    "over15": 78
+  },
+  {
+    "match_id": "mt_511541273",
+    "league": "Liga Portugal Betclic",
+    "date": "2026-12-13T20:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "FC Porto",
+    "away_team": "CF Estrela Amadora",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.29,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        3,
+        2,
+        1,
+        4,
+        2,
+        2,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    "odds": 1.3,
+    "exp_home": 2.23,
+    "exp_away": 0.6,
+    "exp_total": 2.83,
+    "over15": 77
+  },
+  {
+    "match_id": "mt_206963369",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-13T17:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "PAOK",
+    "away_team": "Panathinaikos",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        2,
+        1,
+        2,
+        1,
+        4,
+        2,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.57,
+      "avg_conceded": 0.29,
+      "goals_list": [
+        5,
+        1,
+        2,
+        2,
+        2,
+        4,
+        2
+      ]
+    },
+    "odds": 1.32,
+    "exp_home": 0.81,
+    "exp_away": 1.96,
+    "exp_total": 2.77,
+    "over15": 76
+  },
+  {
+    "match_id": "mt_377340631",
+    "league": "LaLiga",
+    "date": "2026-12-13T13:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Atl\u00e9tico Madrid",
+    "away_team": "Valencia",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.29,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        2,
+        1,
+        3,
+        3,
+        1,
+        5
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        3
+      ]
+    },
+    "odds": 1.33,
+    "exp_home": 1.43,
+    "exp_away": 1.26,
+    "exp_total": 2.69,
+    "over15": 75
+  },
+  {
+    "match_id": "mt_644908663",
+    "league": "Serie A",
+    "date": "2026-12-13T19:45:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Napoli",
+    "away_team": "Milan",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        3,
+        4,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.29,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        2,
+        2,
+        3,
+        2,
+        5,
+        1,
+        1
+      ]
+    },
+    "odds": 1.33,
+    "exp_home": 1.02,
+    "exp_away": 1.67,
+    "exp_total": 2.69,
+    "over15": 75
+  },
+  {
+    "match_id": "mt_466402664",
+    "league": "Bundesliga",
+    "date": "2026-12-13T16:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "TSG Hoffenheim",
+    "away_team": "FC Bayern M\u00fcnchen",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        2,
+        3,
+        0,
+        2,
+        0,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.14,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        6,
+        3,
+        2,
+        2,
+        1,
+        0,
+        1
+      ]
+    },
+    "odds": 1.35,
+    "exp_home": 0.86,
+    "exp_away": 1.77,
+    "exp_total": 2.63,
+    "over15": 74
   },
   {
     "match_id": "mt_378085561",
@@ -5297,23 +3329,23 @@
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.57,
+      "avg_scored": 0.14,
+      "avg_conceded": 1.43,
       "goals_list": [
-        2,
         0,
         0,
         0,
         1,
         0,
+        0,
         0
       ]
     },
-    "odds": 1.32,
-    "exp_home": 2.23,
-    "exp_away": 0.53,
-    "exp_total": 2.76,
-    "over15": 76
+    "odds": 1.41,
+    "exp_home": 2.09,
+    "exp_away": 0.38,
+    "exp_total": 2.47,
+    "over15": 71
   },
   {
     "match_id": "mt_649815068",
@@ -5324,160 +3356,37 @@
     "away_team": "Servette FC",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        5,
-        0,
-        1,
-        1,
-        2,
-        2,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        3,
-        2,
-        1,
-        0,
-        0,
-        0
-      ]
-    },
-    "odds": 1.33,
-    "exp_home": 1.36,
-    "exp_away": 1.36,
-    "exp_total": 2.72,
-    "over15": 75
-  },
-  {
-    "match_id": "mt_899809544",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-13T15:30:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Casa Pia",
-    "away_team": "CD Nacional",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        1,
-        2,
-        0,
-        2,
-        0,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        1,
-        0,
-        2,
-        1,
-        0,
-        1,
-        2
-      ]
-    },
-    "odds": 1.41,
-    "exp_home": 1.31,
-    "exp_away": 1.16,
-    "exp_total": 2.47,
-    "over15": 71
-  },
-  {
-    "match_id": "mt_371502430",
-    "league": "Swiss Super League",
-    "date": "2026-12-13T15:30:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "FC Sion",
-    "away_team": "Basel",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        0,
-        1,
-        1,
-        4,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
+      "avg_scored": 1.57,
       "avg_conceded": 2.14,
       "goals_list": [
-        1,
-        0,
         0,
         1,
-        3,
-        0,
-        1
-      ]
-    },
-    "odds": 1.47,
-    "exp_home": 1.63,
-    "exp_away": 0.73,
-    "exp_total": 2.36,
-    "over15": 68
-  },
-  {
-    "match_id": "mt_466486754",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-13T18:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Vit\u00f3ria SC",
-    "away_team": "FC Alverca",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.14,
-      "goals_list": [
         1,
-        1,
-        0,
-        5,
-        0,
-        1,
-        1
+        2,
+        2,
+        2,
+        3
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.57,
+      "avg_scored": 1.0,
       "avg_conceded": 0.86,
       "goals_list": [
         3,
+        2,
         1,
-        4,
         0,
         0,
-        1,
-        2
+        0,
+        1
       ]
     },
-    "odds": 1.49,
-    "exp_home": 0.98,
-    "exp_away": 1.34,
-    "exp_total": 2.32,
-    "over15": 67
+    "odds": 1.43,
+    "exp_home": 1.04,
+    "exp_away": 1.4,
+    "exp_total": 2.44,
+    "over15": 70
   },
   {
     "match_id": "mt_643222330",
@@ -5491,10 +3400,215 @@
       "avg_scored": 0.86,
       "avg_conceded": 1.71,
       "goals_list": [
+        0,
+        1,
+        2,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        1,
+        3,
+        0,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    "odds": 1.43,
+    "exp_home": 0.9,
+    "exp_away": 1.56,
+    "exp_total": 2.46,
+    "over15": 70
+  },
+  {
+    "match_id": "mt_899809544",
+    "league": "Liga Portugal Betclic",
+    "date": "2026-12-13T15:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Casa Pia",
+    "away_team": "CD Nacional",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        2,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        0,
+        2,
         1,
         0,
         1,
         2,
+        0
+      ]
+    },
+    "odds": 1.45,
+    "exp_home": 1.52,
+    "exp_away": 0.89,
+    "exp_total": 2.41,
+    "over15": 69
+  },
+  {
+    "match_id": "mt_371502430",
+    "league": "Swiss Super League",
+    "date": "2026-12-13T15:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "FC Sion",
+    "away_team": "Basel",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        0,
+        1,
+        1,
+        4,
+        2,
+        0,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        0,
+        0,
+        1,
+        3,
+        0,
+        1,
+        1
+      ]
+    },
+    "odds": 1.47,
+    "exp_home": 1.57,
+    "exp_away": 0.78,
+    "exp_total": 2.35,
+    "over15": 68
+  },
+  {
+    "match_id": "mt_512888222",
+    "league": "Serie B",
+    "date": "2026-12-13T18:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Modena",
+    "away_team": "Catanzaro",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 0.43,
+      "goals_list": [
+        2,
+        1,
+        2,
+        2,
+        1,
+        3,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        1,
+        1,
+        0,
+        3,
+        3,
+        2,
+        1
+      ]
+    },
+    "odds": 1.52,
+    "exp_home": 1.49,
+    "exp_away": 0.79,
+    "exp_total": 2.28,
+    "over15": 66
+  },
+  {
+    "match_id": "mt_899874948",
+    "league": "LaLiga",
+    "date": "2026-12-13T20:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Real Madrid",
+    "away_team": "Osasuna",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.29,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        2,
+        3,
+        3,
+        2,
+        1,
+        4,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        2,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "odds": 1.54,
+    "exp_home": 1.43,
+    "exp_away": 0.79,
+    "exp_total": 2.22,
+    "over15": 65
+  },
+  {
+    "match_id": "mt_466486754",
+    "league": "Liga Portugal Betclic",
+    "date": "2026-12-13T18:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Vit\u00f3ria SC",
+    "away_team": "FC Alverca",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        1,
+        0,
+        5,
+        0,
         1,
         1,
         0
@@ -5502,105 +3616,23 @@
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.0,
+      "avg_scored": 1.57,
+      "avg_conceded": 0.86,
       "goals_list": [
-        1,
-        1,
         3,
+        1,
+        4,
         0,
         0,
         1,
         2
       ]
     },
-    "odds": 1.52,
-    "exp_home": 0.83,
-    "exp_away": 1.44,
-    "exp_total": 2.27,
-    "over15": 66
-  },
-  {
-    "match_id": "mt_155834834",
-    "league": "Premier League",
-    "date": "2026-12-13T14:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Brighton & Hove Albion",
-    "away_team": "Everton",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        5,
-        0,
-        1,
-        2,
-        0,
-        0,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        0,
-        0,
-        1,
-        3,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.61,
-    "exp_home": 1.41,
-    "exp_away": 0.67,
-    "exp_total": 2.08,
-    "over15": 62
-  },
-  {
-    "match_id": "mt_377340631",
-    "league": "LaLiga",
-    "date": "2026-12-13T13:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Atl\u00e9tico Madrid",
-    "away_team": "Valencia",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        1,
-        2,
-        1,
-        3,
-        3,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        2,
-        0,
-        1,
-        1,
-        0,
-        1,
-        1
-      ]
-    },
-    "odds": 1.61,
-    "exp_home": 1.37,
-    "exp_away": 0.73,
-    "exp_total": 2.1,
-    "over15": 62
+    "odds": 1.67,
+    "exp_home": 0.9,
+    "exp_away": 1.13,
+    "exp_total": 2.03,
+    "over15": 60
   },
   {
     "match_id": "mt_150999003",
@@ -5611,119 +3643,37 @@
     "away_team": "Carrarese",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.43,
+      "avg_scored": 1.57,
       "avg_conceded": 0.71,
       "goals_list": [
-        0,
         2,
         2,
         4,
         0,
         0,
+        2,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        2,
+        0,
+        0,
+        1,
+        1,
+        3,
         2
       ]
     },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        1,
-        2,
-        0,
-        0,
-        1,
-        1,
-        3
-      ]
-    },
-    "odds": 1.64,
-    "exp_home": 1.26,
-    "exp_away": 0.81,
-    "exp_total": 2.07,
-    "over15": 61
-  },
-  {
-    "match_id": "mt_155834893",
-    "league": "Premier League",
-    "date": "2026-12-13T14:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Sunderland",
-    "away_team": "Nottingham Forest",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        0,
-        0,
-        1,
-        1,
-        0,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        0,
-        1,
-        0,
-        3,
-        0,
-        3,
-        1
-      ]
-    },
-    "odds": 1.79,
-    "exp_home": 0.73,
-    "exp_away": 1.16,
-    "exp_total": 1.89,
-    "over15": 56
-  },
-  {
-    "match_id": "mt_377317805",
-    "league": "Liga Portugal Betclic",
-    "date": "2026-12-13T11:00:00.000Z",
-    "date_key": "2026-12-13",
-    "home_team": "Acad\u00e9mico Viseu FC",
-    "away_team": "FC Arouca",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        2,
-        2,
-        2,
-        2,
-        2,
-        0,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        1,
-        2,
-        1,
-        1,
-        1,
-        0,
-        0
-      ]
-    },
-    "odds": 1.85,
-    "exp_home": 1.0,
-    "exp_away": 0.82,
-    "exp_total": 1.82,
-    "over15": 54
+    "odds": 1.67,
+    "exp_home": 1.13,
+    "exp_away": 0.88,
+    "exp_total": 2.01,
+    "over15": 60
   },
   {
     "match_id": "mt_733621617",
@@ -5735,36 +3685,118 @@
     "home_form": {
       "n_games": 7,
       "avg_scored": 1.43,
-      "avg_conceded": 0.71,
+      "avg_conceded": 0.86,
       "goals_list": [
-        1,
         2,
         1,
         1,
         2,
         2,
+        1,
         1
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.29,
+      "avg_scored": 1.57,
+      "avg_conceded": 0.57,
       "goals_list": [
-        2,
         3,
         2,
         2,
         2,
         2,
+        0,
+        0
+      ]
+    },
+    "odds": 1.72,
+    "exp_home": 0.83,
+    "exp_away": 1.11,
+    "exp_total": 1.94,
+    "over15": 58
+  },
+  {
+    "match_id": "mt_155834893",
+    "league": "Premier League",
+    "date": "2026-12-13T14:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Sunderland",
+    "away_team": "Nottingham Forest",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.57,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        1,
+        0,
+        3,
+        0,
+        3,
+        1,
         0
       ]
     },
     "odds": 1.89,
-    "exp_home": 0.63,
-    "exp_away": 1.14,
-    "exp_total": 1.77,
+    "exp_home": 0.78,
+    "exp_away": 0.98,
+    "exp_total": 1.76,
     "over15": 53
+  },
+  {
+    "match_id": "mt_155834834",
+    "league": "Premier League",
+    "date": "2026-12-13T14:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Brighton & Hove Albion",
+    "away_team": "Everton",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.43,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        0,
+        1,
+        3,
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    "odds": 2.08,
+    "exp_home": 0.83,
+    "exp_away": 0.8,
+    "exp_total": 1.63,
+    "over15": 48
   },
   {
     "match_id": "mt_378666883",
@@ -5775,119 +3807,37 @@
     "away_team": "Arezzo",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 0.43,
+      "avg_scored": 0.57,
       "avg_conceded": 1.43,
       "goals_list": [
-        0,
         1,
         0,
         0,
         0,
         2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        0,
-        1,
-        0,
-        0,
-        1,
         0,
         1
       ]
     },
-    "odds": 2.27,
-    "exp_home": 0.74,
-    "exp_away": 0.74,
-    "exp_total": 1.48,
-    "over15": 44
-  },
-  {
-    "match_id": "mt_988230990",
-    "league": "Serie A",
-    "date": "2026-12-14T19:45:00.000Z",
-    "date_key": "2026-12-14",
-    "home_team": "Juventus",
-    "away_team": "Monza",
-    "home_form": {
+    "away_form": {
       "n_games": 7,
-      "avg_scored": 1.43,
+      "avg_scored": 0.43,
       "avg_conceded": 1.43,
       "goals_list": [
+        1,
         0,
-        2,
         0,
-        2,
-        2,
-        4,
+        1,
+        0,
+        1,
         0
       ]
     },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        4,
-        2,
-        1,
-        1,
-        0,
-        3,
-        0
-      ]
-    },
-    "odds": 1.2,
-    "exp_home": 1.76,
-    "exp_away": 1.48,
-    "exp_total": 3.24,
-    "over15": 83
-  },
-  {
-    "match_id": "mt_644033359",
-    "league": "Ligue 2",
-    "date": "2026-12-14T19:45:00.000Z",
-    "date_key": "2026-12-14",
-    "home_team": "Sochaux",
-    "away_team": "Montpellier",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.0,
-      "goals_list": [
-        1,
-        1,
-        2,
-        1,
-        0,
-        0,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        2,
-        3,
-        2,
-        3,
-        2,
-        0
-      ]
-    },
-    "odds": 1.22,
-    "exp_home": 0.82,
-    "exp_away": 2.28,
-    "exp_total": 3.1,
-    "over15": 82
+    "odds": 2.13,
+    "exp_home": 0.84,
+    "exp_away": 0.74,
+    "exp_total": 1.58,
+    "over15": 47
   },
   {
     "match_id": "mt_022032485",
@@ -5898,37 +3848,78 @@
     "away_team": "Sporting Braga",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 2.29,
-      "avg_conceded": 1.0,
+      "avg_scored": 2.43,
+      "avg_conceded": 0.86,
       "goals_list": [
-        3,
         1,
         2,
         2,
         1,
         3,
+        4,
         4
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 1.0,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.29,
       "goals_list": [
-        0,
         1,
         1,
         0,
         3,
         1,
+        1,
+        3
+      ]
+    },
+    "odds": 1.23,
+    "exp_home": 2.04,
+    "exp_away": 1.05,
+    "exp_total": 3.09,
+    "over15": 81
+  },
+  {
+    "match_id": "mt_644033359",
+    "league": "Ligue 2",
+    "date": "2026-12-14T19:45:00.000Z",
+    "date_key": "2026-12-14",
+    "home_team": "Sochaux",
+    "away_team": "Montpellier",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        2,
+        3,
+        2,
+        3,
+        2,
+        0,
         1
       ]
     },
-    "odds": 1.37,
-    "exp_home": 1.67,
-    "exp_away": 0.91,
-    "exp_total": 2.58,
-    "over15": 73
+    "odds": 1.27,
+    "exp_home": 0.75,
+    "exp_away": 2.15,
+    "exp_total": 2.9,
+    "over15": 79
   },
   {
     "match_id": "mt_890640006",
@@ -5939,37 +3930,37 @@
     "away_team": "Tottenham Hotspur",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 1.29,
-      "avg_conceded": 1.14,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.0,
       "goals_list": [
-        0,
         1,
         2,
         0,
         2,
         3,
-        1
+        1,
+        2
       ]
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 1.71,
+      "avg_scored": 1.43,
       "avg_conceded": 0.43,
       "goals_list": [
-        3,
         2,
         2,
         0,
         2,
         2,
+        1,
         1
       ]
     },
-    "odds": 1.61,
-    "exp_home": 0.68,
-    "exp_away": 1.41,
-    "exp_total": 2.09,
-    "over15": 62
+    "odds": 1.75,
+    "exp_home": 0.78,
+    "exp_away": 1.14,
+    "exp_total": 1.92,
+    "over15": 57
   },
   {
     "match_id": "mt_733762317",
@@ -5980,13 +3971,54 @@
     "away_team": "Celta Vigo",
     "home_form": {
       "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 0.57,
+      "avg_scored": 0.71,
+      "avg_conceded": 0.71,
       "goals_list": [
-        1,
         0,
         1,
         1,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "odds": 2.08,
+    "exp_home": 1.03,
+    "exp_away": 0.59,
+    "exp_total": 1.62,
+    "over15": 48
+  },
+  {
+    "match_id": "mt_156139635",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-16T17:00:00.000Z",
+    "date_key": "2026-12-16",
+    "home_team": "Atromitos Athens",
+    "away_team": "AEK Athens",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        1,
+        1,
+        3,
         0,
         1,
         0
@@ -5994,22 +4026,22 @@
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.57,
-      "avg_conceded": 1.14,
+      "avg_scored": 2.29,
+      "avg_conceded": 0.86,
       "goals_list": [
+        2,
+        3,
+        5,
         0,
         2,
-        0,
-        0,
-        0,
         1,
-        1
+        3
       ]
     },
-    "odds": 3.03,
-    "exp_home": 0.71,
-    "exp_away": 0.48,
-    "exp_total": 1.19,
-    "over15": 33
+    "odds": 1.2,
+    "exp_home": 0.82,
+    "exp_away": 2.39,
+    "exp_total": 3.21,
+    "over15": 83
   }
 ]
