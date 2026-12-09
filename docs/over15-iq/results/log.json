@@ -10127,9 +10127,9 @@
     "prob": 74,
     "exp_total": 2.62,
     "odds": 1.35,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 11
   },
   {
     "id": "over15:mt_377128780",
@@ -10141,9 +10141,9 @@
     "prob": 73,
     "exp_total": 2.58,
     "odds": 1.37,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_733753912",
@@ -10155,9 +10155,9 @@
     "prob": 71,
     "exp_total": 2.47,
     "odds": 1.41,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_378666801",
@@ -10169,9 +10169,9 @@
     "prob": 71,
     "exp_total": 2.47,
     "odds": 1.41,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_511589113",
@@ -10183,9 +10183,9 @@
     "prob": 70,
     "exp_total": 2.43,
     "odds": 1.43,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 7
   },
   {
     "id": "over15:mt_155684177",
@@ -10197,9 +10197,9 @@
     "prob": 69,
     "exp_total": 2.38,
     "odds": 1.45,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_644018089",
@@ -10211,9 +10211,9 @@
     "prob": 68,
     "exp_total": 2.34,
     "odds": 1.47,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_899874365",
@@ -10225,9 +10225,9 @@
     "prob": 68,
     "exp_total": 2.36,
     "odds": 1.47,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_200270630",
@@ -10239,9 +10239,9 @@
     "prob": 66,
     "exp_total": 2.28,
     "odds": 1.52,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 0
   },
   {
     "id": "over15:mt_899874309",
@@ -10253,9 +10253,9 @@
     "prob": 66,
     "exp_total": 2.25,
     "odds": 1.52,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_643222329",
@@ -10267,9 +10267,9 @@
     "prob": 66,
     "exp_total": 2.26,
     "odds": 1.52,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_150304491",
@@ -10281,9 +10281,9 @@
     "prob": 66,
     "exp_total": 2.24,
     "odds": 1.52,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_899742727",
@@ -10295,9 +10295,9 @@
     "prob": 64,
     "exp_total": 2.17,
     "odds": 1.56,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_024847711",
@@ -10309,9 +10309,9 @@
     "prob": 63,
     "exp_total": 2.13,
     "odds": 1.59,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_988360306",
@@ -10323,9 +10323,9 @@
     "prob": 60,
     "exp_total": 2.04,
     "odds": 1.67,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_200219581",
@@ -10337,9 +10337,9 @@
     "prob": 59,
     "exp_total": 2.0,
     "odds": 1.69,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_466425089",
@@ -10351,9 +10351,9 @@
     "prob": 58,
     "exp_total": 1.94,
     "odds": 1.72,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_644620438",
@@ -10365,9 +10365,9 @@
     "prob": 42,
     "exp_total": 1.43,
     "odds": 2.38,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_377145327",
@@ -10379,9 +10379,9 @@
     "prob": 83,
     "exp_total": 3.24,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_200219512",
@@ -10393,9 +10393,9 @@
     "prob": 79,
     "exp_total": 2.91,
     "odds": 1.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 7
   },
   {
     "id": "over15:mt_377488724",
@@ -10407,9 +10407,9 @@
     "prob": 78,
     "exp_total": 2.84,
     "odds": 1.28,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_022357058",
@@ -10421,9 +10421,9 @@
     "prob": 75,
     "exp_total": 2.71,
     "odds": 1.33,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_899809522",
@@ -10435,9 +10435,9 @@
     "prob": 72,
     "exp_total": 2.55,
     "odds": 1.39,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 6
   },
   {
     "id": "over15:mt_512726618",
@@ -10449,9 +10449,9 @@
     "prob": 69,
     "exp_total": 2.38,
     "odds": 1.45,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_372655547",
@@ -10463,9 +10463,9 @@
     "prob": 78,
     "exp_total": 2.87,
     "odds": 1.28,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_372650527",
@@ -10477,9 +10477,9 @@
     "prob": 60,
     "exp_total": 2.04,
     "odds": 1.67,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_155834711",
@@ -10491,9 +10491,9 @@
     "prob": 83,
     "exp_total": 3.2,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_899703027",
@@ -10505,9 +10505,9 @@
     "prob": 80,
     "exp_total": 2.99,
     "odds": 1.25,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_643138823",
@@ -10519,9 +10519,9 @@
     "prob": 80,
     "exp_total": 2.98,
     "odds": 1.25,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_649810121",
@@ -10533,9 +10533,9 @@
     "prob": 77,
     "exp_total": 2.79,
     "odds": 1.3,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_733509342",
@@ -10547,9 +10547,9 @@
     "prob": 81,
     "exp_total": 3.04,
     "odds": 1.23,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_377416126",
@@ -10561,9 +10561,9 @@
     "prob": 82,
     "exp_total": 3.15,
     "odds": 1.22,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_895333537",
@@ -10575,9 +10575,9 @@
     "prob": 80,
     "exp_total": 3.01,
     "odds": 1.25,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 6
   },
   {
     "id": "over15:mt_733654570",
@@ -10589,9 +10589,9 @@
     "prob": 79,
     "exp_total": 2.95,
     "odds": 1.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_200175788",
@@ -10603,9 +10603,9 @@
     "prob": 77,
     "exp_total": 2.79,
     "odds": 1.3,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_739444947",
@@ -10617,9 +10617,9 @@
     "prob": 75,
     "exp_total": 2.72,
     "odds": 1.33,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_024111424",
@@ -10631,9 +10631,9 @@
     "prob": 72,
     "exp_total": 2.52,
     "odds": 1.39,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_150999054",
@@ -10645,9 +10645,9 @@
     "prob": 68,
     "exp_total": 2.34,
     "odds": 1.47,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_644092902",
@@ -10659,9 +10659,9 @@
     "prob": 65,
     "exp_total": 2.23,
     "odds": 1.54,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_378666874",
@@ -10673,9 +10673,9 @@
     "prob": 65,
     "exp_total": 2.23,
     "odds": 1.54,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_988327224",
@@ -10687,9 +10687,9 @@
     "prob": 63,
     "exp_total": 2.15,
     "odds": 1.59,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 6
   },
   {
     "id": "over15:mt_511948367",
@@ -10701,9 +10701,9 @@
     "prob": 57,
     "exp_total": 1.9,
     "odds": 1.75,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_733654027",
@@ -10785,9 +10785,9 @@
     "prob": 72,
     "exp_total": 2.54,
     "odds": 1.39,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_206555609",
@@ -12031,6 +12031,580 @@
     "prob": 83,
     "exp_total": 3.21,
     "odds": 1.2,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_377416273",
+    "scanner": "over15",
+    "match_id": "mt_377416273",
+    "match": "Charlton Athletic vs Swansea City",
+    "league": "Championship",
+    "date": "2026-12-12T15:00:00.000Z",
+    "prob": 82,
+    "exp_total": 3.1,
+    "odds": 1.22,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_200175860",
+    "scanner": "over15",
+    "match_id": "mt_200175860",
+    "match": "Lincoln City vs Norwich City",
+    "league": "Championship",
+    "date": "2026-12-13T14:00:00.000Z",
+    "prob": 83,
+    "exp_total": 3.2,
+    "odds": 1.2,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_511589129",
+    "scanner": "over15",
+    "match_id": "mt_511589129",
+    "match": "FC Bayern M\u00fcnchen vs SV Werder Bremen",
+    "league": "Bundesliga",
+    "date": "2026-12-18T19:30:00.000Z",
+    "prob": 81,
+    "exp_total": 3.08,
+    "odds": 1.23,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_644092029",
+    "scanner": "over15",
+    "match_id": "mt_644092029",
+    "match": "West Bromwich Albion vs Sheffield United",
+    "league": "Championship",
+    "date": "2026-12-18T20:00:00.000Z",
+    "prob": 76,
+    "exp_total": 2.74,
+    "odds": 1.32,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_512888244",
+    "scanner": "over15",
+    "match_id": "mt_512888244",
+    "match": "Hellas Verona vs Cremonese",
+    "league": "Serie B",
+    "date": "2026-12-18T19:30:00.000Z",
+    "prob": 65,
+    "exp_total": 2.22,
+    "odds": 1.54,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_733654626",
+    "scanner": "over15",
+    "match_id": "mt_733654626",
+    "match": "Swansea City vs Preston North End",
+    "league": "Championship",
+    "date": "2026-12-19T12:30:00.000Z",
+    "prob": 83,
+    "exp_total": 3.22,
+    "odds": 1.2,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_207398127",
+    "scanner": "over15",
+    "match_id": "mt_207398127",
+    "match": "Basel vs FC Z\u00fcrich",
+    "league": "Swiss Super League",
+    "date": "2026-12-19T19:30:00.000Z",
+    "prob": 83,
+    "exp_total": 3.23,
+    "odds": 1.2,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_378085572",
+    "scanner": "over15",
+    "match_id": "mt_378085572",
+    "match": "Asteras Aktor vs PAOK",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-19T17:30:00.000Z",
+    "prob": 80,
+    "exp_total": 3.01,
+    "odds": 1.25,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_988327433",
+    "scanner": "over15",
+    "match_id": "mt_988327433",
+    "match": "Birmingham City vs West Ham United",
+    "league": "Championship",
+    "date": "2026-12-19T12:30:00.000Z",
+    "prob": 79,
+    "exp_total": 2.94,
+    "odds": 1.27,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_022015240",
+    "scanner": "over15",
+    "match_id": "mt_022015240",
+    "match": "RB Leipzig vs Borussia Dortmund",
+    "league": "Bundesliga",
+    "date": "2026-12-19T17:30:00.000Z",
+    "prob": 79,
+    "exp_total": 2.95,
+    "odds": 1.27,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_466402689",
+    "scanner": "over15",
+    "match_id": "mt_466402689",
+    "match": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
+    "league": "Bundesliga",
+    "date": "2026-12-19T14:30:00.000Z",
+    "prob": 79,
+    "exp_total": 2.93,
+    "odds": 1.27,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_200855369",
+    "scanner": "over15",
+    "match_id": "mt_200855369",
+    "match": "Fortuna Sittard vs Sparta Rotterdam",
+    "league": "Eredivisie",
+    "date": "2026-12-19T17:45:00.000Z",
+    "prob": 78,
+    "exp_total": 2.89,
+    "odds": 1.28,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_468951499",
+    "scanner": "over15",
+    "match_id": "mt_468951499",
+    "match": "FC Lausanne-Sport vs FC St. Gallen 1879",
+    "league": "Swiss Super League",
+    "date": "2026-12-19T17:00:00.000Z",
+    "prob": 78,
+    "exp_total": 2.85,
+    "odds": 1.28,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_733764466",
+    "scanner": "over15",
+    "match_id": "mt_733764466",
+    "match": "Grasshopper Club Z\u00fcrich vs FC Luzern",
+    "league": "Swiss Super League",
+    "date": "2026-12-19T17:00:00.000Z",
+    "prob": 78,
+    "exp_total": 2.89,
+    "odds": 1.28,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_981777121",
+    "scanner": "over15",
+    "match_id": "mt_981777121",
+    "match": "Empoli vs Sampdoria",
+    "league": "Serie B",
+    "date": "2026-12-19T16:15:00.000Z",
+    "prob": 78,
+    "exp_total": 2.88,
+    "odds": 1.28,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_643222396",
+    "scanner": "over15",
+    "match_id": "mt_643222396",
+    "match": "Padova vs Cesena",
+    "league": "Serie B",
+    "date": "2026-12-19T14:00:00.000Z",
+    "prob": 78,
+    "exp_total": 2.86,
+    "odds": 1.28,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_895333502",
+    "scanner": "over15",
+    "match_id": "mt_895333502",
+    "match": "Ascoli vs Modena",
+    "league": "Serie B",
+    "date": "2026-12-19T18:30:00.000Z",
+    "prob": 77,
+    "exp_total": 2.81,
+    "odds": 1.3,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_467000782",
+    "scanner": "over15",
+    "match_id": "mt_467000782",
+    "match": "L.R. Vicenza vs S\u00fcdtirol",
+    "league": "Serie B",
+    "date": "2026-12-19T14:00:00.000Z",
+    "prob": 77,
+    "exp_total": 2.82,
+    "odds": 1.3,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_644092013",
+    "scanner": "over15",
+    "match_id": "mt_644092013",
+    "match": "Southampton vs Blackburn Rovers",
+    "league": "Championship",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 76,
+    "exp_total": 2.76,
+    "odds": 1.32,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_511497668",
+    "scanner": "over15",
+    "match_id": "mt_511497668",
+    "match": "Sassuolo vs Parma",
+    "league": "Serie A",
+    "date": "2026-12-19T14:00:00.000Z",
+    "prob": 76,
+    "exp_total": 2.73,
+    "odds": 1.32,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_988360378",
+    "scanner": "over15",
+    "match_id": "mt_988360378",
+    "match": "Bournemouth vs Coventry City",
+    "league": "Premier League",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 75,
+    "exp_total": 2.71,
+    "odds": 1.33,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_511948988",
+    "scanner": "over15",
+    "match_id": "mt_511948988",
+    "match": "Watford vs Bolton Wanderers",
+    "league": "Championship",
+    "date": "2026-12-19T12:30:00.000Z",
+    "prob": 75,
+    "exp_total": 2.72,
+    "odds": 1.33,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_733746359",
+    "scanner": "over15",
+    "match_id": "mt_733746359",
+    "match": "1. FSV Mainz 05 vs 1. FC K\u00f6ln",
+    "league": "Bundesliga",
+    "date": "2026-12-19T14:30:00.000Z",
+    "prob": 73,
+    "exp_total": 2.6,
+    "odds": 1.37,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_733621632",
+    "scanner": "over15",
+    "match_id": "mt_733621632",
+    "match": "Manchester City vs Hull City",
+    "league": "Premier League",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 72,
+    "exp_total": 2.53,
+    "odds": 1.39,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_739444952",
+    "scanner": "over15",
+    "match_id": "mt_739444952",
+    "match": "Benevento vs Pisa",
+    "league": "Serie B",
+    "date": "2026-12-19T14:00:00.000Z",
+    "prob": 72,
+    "exp_total": 2.54,
+    "odds": 1.39,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_511948977",
+    "scanner": "over15",
+    "match_id": "mt_511948977",
+    "match": "Norwich City vs Wolverhampton",
+    "league": "Championship",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 70,
+    "exp_total": 2.43,
+    "odds": 1.43,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_988236006",
+    "scanner": "over15",
+    "match_id": "mt_988236006",
+    "match": "Milan vs Como",
+    "league": "Serie A",
+    "date": "2026-12-19T17:00:00.000Z",
+    "prob": 70,
+    "exp_total": 2.46,
+    "odds": 1.43,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_155869848",
+    "scanner": "over15",
+    "match_id": "mt_155869848",
+    "match": "Millwall vs Charlton Athletic",
+    "league": "Championship",
+    "date": "2026-12-19T12:30:00.000Z",
+    "prob": 69,
+    "exp_total": 2.4,
+    "odds": 1.45,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_511948966",
+    "scanner": "over15",
+    "match_id": "mt_511948966",
+    "match": "Derby County vs Lincoln City",
+    "league": "Championship",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 67,
+    "exp_total": 2.3,
+    "odds": 1.49,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_899703685",
+    "scanner": "over15",
+    "match_id": "mt_899703685",
+    "match": "Burnley vs Stoke City",
+    "league": "Championship",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 67,
+    "exp_total": 2.3,
+    "odds": 1.49,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_377405463",
+    "scanner": "over15",
+    "match_id": "mt_377405463",
+    "match": "Leeds United vs Fulham",
+    "league": "Premier League",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 63,
+    "exp_total": 2.13,
+    "odds": 1.59,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_644694328",
+    "scanner": "over15",
+    "match_id": "mt_644694328",
+    "match": "FC Alverca vs Gil Vicente",
+    "league": "Liga Portugal Betclic",
+    "date": "2026-12-19T18:00:00.000Z",
+    "prob": 63,
+    "exp_total": 2.13,
+    "odds": 1.59,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_511976982",
+    "scanner": "over15",
+    "match_id": "mt_511976982",
+    "match": "Brentford vs Newcastle United",
+    "league": "Premier League",
+    "date": "2026-12-19T12:30:00.000Z",
+    "prob": 61,
+    "exp_total": 2.06,
+    "odds": 1.64,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_466425674",
+    "scanner": "over15",
+    "match_id": "mt_466425674",
+    "match": "Osasuna vs Villarreal",
+    "league": "LaLiga",
+    "date": "2026-12-19T17:30:00.000Z",
+    "prob": 60,
+    "exp_total": 2.03,
+    "odds": 1.67,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_899742792",
+    "scanner": "over15",
+    "match_id": "mt_899742792",
+    "match": "Liverpool vs Tottenham Hotspur",
+    "league": "Premier League",
+    "date": "2026-12-19T17:30:00.000Z",
+    "prob": 59,
+    "exp_total": 1.97,
+    "odds": 1.69,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_150999069",
+    "scanner": "over15",
+    "match_id": "mt_150999069",
+    "match": "Carrarese vs Avellino",
+    "league": "Serie B",
+    "date": "2026-12-19T14:00:00.000Z",
+    "prob": 57,
+    "exp_total": 1.92,
+    "odds": 1.75,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_899809533",
+    "scanner": "over15",
+    "match_id": "mt_899809533",
+    "match": "FC Arouca vs Casa Pia",
+    "league": "Liga Portugal Betclic",
+    "date": "2026-12-19T20:30:00.000Z",
+    "prob": 56,
+    "exp_total": 1.87,
+    "odds": 1.79,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_466280290",
+    "scanner": "over15",
+    "match_id": "mt_466280290",
+    "match": "Middlesbrough vs Portsmouth",
+    "league": "Championship",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 48,
+    "exp_total": 1.63,
+    "odds": 2.08,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_733654647",
+    "scanner": "over15",
+    "match_id": "mt_733654647",
+    "match": "Wrexham vs Queens Park Rangers",
+    "league": "Championship",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 44,
+    "exp_total": 1.49,
+    "odds": 2.27,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_643138849",
+    "scanner": "over15",
+    "match_id": "mt_643138849",
+    "match": "NPS Volos vs APO Levadiakos",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-19T15:00:00.000Z",
+    "prob": 44,
+    "exp_total": 1.48,
+    "odds": 2.27,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_511597149",
+    "scanner": "over15",
+    "match_id": "mt_511597149",
+    "match": "Valencia vs Espanyol",
+    "league": "LaLiga",
+    "date": "2026-12-19T15:15:00.000Z",
+    "prob": 40,
+    "exp_total": 1.38,
+    "odds": 2.5,
     "status": "pending",
     "result": null,
     "actual_total": null
