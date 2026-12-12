@@ -78,6 +78,36 @@ FIXTURE_WINDOW_DAYS = 10
 # taste.
 MIN_ODDS = 1.20
 
+# SCORING-CONSISTENCY FILTER (user request, 2026-12-12). Over 1.5 can be
+# sunk by one team that keeps blanking (e.g. a side whose recent goals read
+# 0/3/0/0/0/1/3 -- its average looks fine but it only scored in 3 of 7).
+# A fixture is shown only if BOTH teams scored at least one goal (i.e. more
+# than 0.5) in at least SCORING_MIN_GAMES of their last SCORING_WINDOW
+# games. Starting point only -- tighten (e.g. 6 or 7 of 7) or loosen to taste;
+# set SCORING_FILTER_ENABLED = False to switch it off.
+SCORING_FILTER_ENABLED = True
+SCORING_WINDOW = 7
+SCORING_MIN_GAMES = 5
+
+
+def scoring_games(form):
+    """(games with 1+ goals scored, games counted) over the last
+    SCORING_WINDOW games of a team's form."""
+    goals = (form.get("goals_list") or [])[-SCORING_WINDOW:]
+    return sum(1 for g in goals if g > 0.5), len(goals)
+
+
+def passes_scoring_filter(h_form, a_form):
+    """True if both teams have enough recent games with a goal. Needs at
+    least SCORING_MIN_GAMES games of history for each team."""
+    if not SCORING_FILTER_ENABLED:
+        return True
+    for form in (h_form, a_form):
+        hit, n = scoring_games(form)
+        if n < SCORING_MIN_GAMES or hit < SCORING_MIN_GAMES:
+            return False
+    return True
+
 
 def implied_odds(prob_pct):
     """Fair decimal odds implied by a probability percentage (100/prob).
@@ -333,6 +363,13 @@ def build_all_predictions(key):
             if not h_form or not a_form:
                 continue
 
+            if not passes_scoring_filter(h_form, a_form):
+                hh, hn = scoring_games(h_form)
+                ah, an = scoring_games(a_form)
+                print(f"      -> skipped (scoring filter: {m['home_team']['name']} scored in {hh}/{hn}, "
+                      f"{m['away_team']['name']} in {ah}/{an}; need {SCORING_MIN_GAMES}+)")
+                continue
+
             proj = predict_over15(h_form, a_form, lg_scored, lg_conceded)
             odds = implied_odds(proj["over15"])
             if odds is None or odds < MIN_ODDS:
@@ -345,6 +382,8 @@ def build_all_predictions(key):
                 "home_team": m["home_team"]["name"], "away_team": m["away_team"]["name"],
                 "home_form": h_form, "away_form": a_form,
                 "odds": odds,
+                "home_scored_games": scoring_games(h_form)[0], "away_scored_games": scoring_games(a_form)[0],
+                "scoring_window": scoring_games(h_form)[1],
                 **proj,
             }
             all_predictions.append(merged)
@@ -373,7 +412,8 @@ CARD_TEMPLATE = """<div style="background:#1a1f26;border-radius:12px;padding:14p
       <div style="font-size:11px;color:#facc15;font-weight:700">~{odds} odds</div>
     </span>
   </div>
-  <div style="font-size:10px;color:#8b98a8;margin-top:8px">last 5 (old→new): {home_team} {home_hist} &nbsp;|&nbsp; {away_team} {away_hist}</div>
+  <div style="font-size:10px;color:#8b98a8;margin-top:8px">last {n_hist} (old→new): {home_team} {home_hist} &nbsp;|&nbsp; {away_team} {away_hist}</div>
+  <div style="font-size:10px;color:#22c55e;margin-top:3px">&#10003; both teams scoring regularly &mdash; {home_team} scored in {home_sg}/{n_hist}, {away_team} in {away_sg}/{n_hist}</div>
 </div>"""
 
 
@@ -390,6 +430,8 @@ def render_main_cards(predictions):
             exp_home=p["exp_home"], exp_away=p["exp_away"], exp_total=p["exp_total"],
             over15=p["over15"], odds=p["odds"],
             home_hist=home_hist, away_hist=away_hist,
+            n_hist=max(len(p["home_form"]["goals_list"]), len(p["away_form"]["goals_list"])),
+            home_sg=scoring_games(p["home_form"])[0], away_sg=scoring_games(p["away_form"])[0],
         )
     return cards
 
@@ -425,7 +467,7 @@ HTML_TEMPLATE = """<!DOCTYPE html><html><head><meta charset="utf-8">
 <p style="text-align:center;color:#888;font-size:11px;margin-top:0">Powered by TheStatsAPI · {generated}</p>
 <p style="text-align:center;margin:6px 0 0;font-size:12px"><a href="results/index.html" style="color:#f59e0b;text-decoration:none">📊 Results Tracker</a></p>
 <p style="text-align:center;margin:12px 0 4px"><a href="over15_iq_predictions.csv" download style="background:#222;border:1px solid #444;color:white;padding:8px 14px;border-radius:8px;text-decoration:none;font-size:13px">⬇ Download CSV</a></p>
-<p style="text-align:center;color:#8b98a8;font-size:11px;margin:6px 0 0">Match-total Over 1.5 Goals — one of football's safest markets, since EITHER team scoring clears it. Filtered to fixtures implying {min_odds}+ real-world odds, so nothing shown here is priced too short to be worth backing.</p>
+<p style="text-align:center;color:#8b98a8;font-size:11px;margin:6px 0 0">Match-total Over 1.5 Goals — one of football's safest markets, since EITHER team scoring clears it. Filtered to fixtures implying {min_odds}+ real-world odds, and to games where both teams scored in most of their recent matches.</p>
 
 <div id="builderPanel" style="background:#121820;border:1px solid #233040;border-radius:12px;padding:16px;margin:14px 0">
   <div style="font-size:15px;font-weight:800;margin-bottom:10px">🎯 Daily Acca Builder</div>
