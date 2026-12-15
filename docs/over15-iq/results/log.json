@@ -11065,9 +11065,9 @@
     "prob": 81,
     "exp_total": 3.08,
     "odds": 1.23,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_024111443",
@@ -11289,9 +11289,9 @@
     "prob": 70,
     "exp_total": 2.45,
     "odds": 1.43,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_644033400",
@@ -11387,9 +11387,9 @@
     "prob": 64,
     "exp_total": 2.19,
     "odds": 1.56,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_511948343",
@@ -11471,9 +11471,9 @@
     "prob": 83,
     "exp_total": 3.18,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_899874948",
@@ -11485,9 +11485,9 @@
     "prob": 83,
     "exp_total": 3.21,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_517326654",
@@ -11499,9 +11499,9 @@
     "prob": 83,
     "exp_total": 3.23,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_511496557",
@@ -11513,9 +11513,9 @@
     "prob": 83,
     "exp_total": 3.21,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_466100967",
@@ -11527,9 +11527,9 @@
     "prob": 82,
     "exp_total": 3.11,
     "odds": 1.22,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_206963369",
@@ -11541,9 +11541,9 @@
     "prob": 82,
     "exp_total": 3.12,
     "odds": 1.22,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_511597168",
@@ -11555,9 +11555,9 @@
     "prob": 81,
     "exp_total": 3.07,
     "odds": 1.23,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_644908663",
@@ -11569,9 +11569,9 @@
     "prob": 81,
     "exp_total": 3.07,
     "odds": 1.23,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_988928162",
@@ -11583,9 +11583,9 @@
     "prob": 79,
     "exp_total": 2.91,
     "odds": 1.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_512888222",
@@ -11597,9 +11597,9 @@
     "prob": 79,
     "exp_total": 2.95,
     "odds": 1.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_895333598",
@@ -11611,9 +11611,9 @@
     "prob": 79,
     "exp_total": 2.93,
     "odds": 1.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 7
   },
   {
     "id": "over15:mt_378085561",
@@ -11625,9 +11625,9 @@
     "prob": 76,
     "exp_total": 2.76,
     "odds": 1.32,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_649815068",
@@ -11639,9 +11639,9 @@
     "prob": 75,
     "exp_total": 2.72,
     "odds": 1.33,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 6
   },
   {
     "id": "over15:mt_899809544",
@@ -11653,9 +11653,9 @@
     "prob": 71,
     "exp_total": 2.47,
     "odds": 1.41,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_371502430",
@@ -11667,9 +11667,9 @@
     "prob": 68,
     "exp_total": 2.36,
     "odds": 1.47,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_466486754",
@@ -11681,9 +11681,9 @@
     "prob": 67,
     "exp_total": 2.32,
     "odds": 1.49,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_643222330",
@@ -11695,9 +11695,9 @@
     "prob": 66,
     "exp_total": 2.27,
     "odds": 1.52,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_155834834",
@@ -11709,9 +11709,9 @@
     "prob": 62,
     "exp_total": 2.08,
     "odds": 1.61,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_377340631",
@@ -11723,9 +11723,9 @@
     "prob": 62,
     "exp_total": 2.1,
     "odds": 1.61,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_150999003",
@@ -11737,9 +11737,9 @@
     "prob": 61,
     "exp_total": 2.07,
     "odds": 1.64,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_155834893",
@@ -11751,9 +11751,9 @@
     "prob": 56,
     "exp_total": 1.89,
     "odds": 1.79,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_377317805",
@@ -11765,9 +11765,9 @@
     "prob": 54,
     "exp_total": 1.82,
     "odds": 1.85,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_733621617",
@@ -11779,9 +11779,9 @@
     "prob": 53,
     "exp_total": 1.77,
     "odds": 1.89,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_378666883",
@@ -11793,9 +11793,9 @@
     "prob": 44,
     "exp_total": 1.48,
     "odds": 2.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_988230990",
@@ -11807,9 +11807,9 @@
     "prob": 83,
     "exp_total": 3.24,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 3
   },
   {
     "id": "over15:mt_644033359",
@@ -11821,9 +11821,9 @@
     "prob": 82,
     "exp_total": 3.1,
     "odds": 1.22,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 0
   },
   {
     "id": "over15:mt_022032485",
@@ -11835,9 +11835,9 @@
     "prob": 73,
     "exp_total": 2.58,
     "odds": 1.37,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_890640006",
@@ -11849,9 +11849,9 @@
     "prob": 62,
     "exp_total": 2.09,
     "odds": 1.61,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_733762317",
@@ -11863,9 +11863,9 @@
     "prob": 33,
     "exp_total": 1.19,
     "odds": 3.03,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_984076119",
@@ -11877,9 +11877,9 @@
     "prob": 80,
     "exp_total": 3.0,
     "odds": 1.25,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_899755968",
@@ -11891,9 +11891,9 @@
     "prob": 79,
     "exp_total": 2.92,
     "odds": 1.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_733699361",
@@ -11905,9 +11905,9 @@
     "prob": 75,
     "exp_total": 2.67,
     "odds": 1.33,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_155198500",
@@ -11919,9 +11919,9 @@
     "prob": 83,
     "exp_total": 3.24,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_735120673",
@@ -11933,9 +11933,9 @@
     "prob": 82,
     "exp_total": 3.12,
     "odds": 1.22,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 6
   },
   {
     "id": "over15:mt_377266572",
@@ -11947,9 +11947,9 @@
     "prob": 81,
     "exp_total": 3.03,
     "odds": 1.23,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_468951224",
@@ -11961,9 +11961,9 @@
     "prob": 81,
     "exp_total": 3.08,
     "odds": 1.23,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_200713212",
@@ -11975,9 +11975,9 @@
     "prob": 79,
     "exp_total": 2.93,
     "odds": 1.27,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "miss",
+    "actual_total": 1
   },
   {
     "id": "over15:mt_733746376",
@@ -11989,9 +11989,9 @@
     "prob": 80,
     "exp_total": 3.01,
     "odds": 1.25,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_200219055",
@@ -12003,9 +12003,9 @@
     "prob": 78,
     "exp_total": 2.86,
     "odds": 1.28,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_511541273",
@@ -12017,9 +12017,9 @@
     "prob": 77,
     "exp_total": 2.83,
     "odds": 1.3,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 5
   },
   {
     "id": "over15:mt_156139635",
@@ -12045,9 +12045,9 @@
     "prob": 82,
     "exp_total": 3.1,
     "odds": 1.22,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 2
   },
   {
     "id": "over15:mt_200175860",
@@ -12059,9 +12059,9 @@
     "prob": 83,
     "exp_total": 3.2,
     "odds": 1.2,
-    "status": "pending",
-    "result": null,
-    "actual_total": null
+    "status": "settled",
+    "result": "hit",
+    "actual_total": 4
   },
   {
     "id": "over15:mt_511589129",
@@ -12997,6 +12997,48 @@
     "prob": 83,
     "exp_total": 3.22,
     "odds": 1.2,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_155799463",
+    "scanner": "over15",
+    "match_id": "mt_155799463",
+    "match": "SC Telstar vs Willem II Tilburg",
+    "league": "Eredivisie",
+    "date": "2026-12-18T19:00:00.000Z",
+    "prob": 83,
+    "exp_total": 3.23,
+    "odds": 1.2,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_896234555",
+    "scanner": "over15",
+    "match_id": "mt_896234555",
+    "match": "Vancouver Whitecaps vs New England Revolution",
+    "league": "MLS",
+    "date": "2026-12-19T02:00:00.000Z",
+    "prob": 70,
+    "exp_total": 2.43,
+    "odds": 1.43,
+    "status": "pending",
+    "result": null,
+    "actual_total": null
+  },
+  {
+    "id": "over15:mt_155183559",
+    "scanner": "over15",
+    "match_id": "mt_155183559",
+    "match": "Athletic Club vs Real Betis",
+    "league": "LaLiga",
+    "date": "2026-12-21T20:00:00.000Z",
+    "prob": 80,
+    "exp_total": 3.0,
+    "odds": 1.25,
     "status": "pending",
     "result": null,
     "actual_total": null
